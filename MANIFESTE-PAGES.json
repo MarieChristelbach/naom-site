@@ -1,0 +1,345 @@
+[
+  {
+    "file": "a-propos/index.html",
+    "route": "/a-propos/",
+    "title": "Parce que personne ne devrait passer à côté de sa vie · NAOM",
+    "description": "Un projet né d’une conviction : les difficultés organisationnelles ne devraient pas décider à elles seules de la vie que nous pouvons mener.",
+    "robots": "noindex,nofollow"
+  },
+  {
+    "file": "abonnements/index.html",
+    "route": "/abonnements/",
+    "title": "Abonnements · NAOM",
+    "description": "Compose ton abonnement NAOM selon les profils adultes, adolescents, étudiants et enfants de ton foyer.",
+    "robots": "noindex,nofollow"
+  },
+  {
+    "file": "application/index.html",
+    "route": "/application/",
+    "title": "Mon espace NAOM · NAOM",
+    "description": "Mon espace NAOM Retrouver l’application Le lien direct sera branché lorsque le site et l’application partageront leur domaine définitif. Dans cette prévisu",
+    "robots": "noindex,nofollow"
+  },
+  {
+    "file": "assistance/index.html",
+    "route": "/assistance/",
+    "title": "Une réponse claire, à ton rythme · NAOM",
+    "description": "Une question, un souci technique ou une expérience qui ne te convient pas ? Tu peux chercher une réponse ou préparer une demande humaine.",
+    "robots": "noindex,nofollow"
+  },
+  {
+    "file": "assistance/installation/index.html",
+    "route": "/assistance/installation/",
+    "title": "Installer NAOM sur ton appareil · NAOM",
+    "description": "Une application web que tu peux ouvrir depuis ton navigateur ou ajouter à ton écran d’accueil.",
+    "robots": "noindex,nofollow"
+  },
+  {
+    "file": "atelier-createur/index.html",
+    "route": "/atelier-createur/",
+    "title": "Aperçu de l’espace Créateur · NAOM",
+    "description": "Prévisualisation locale de l’atelier de création de ressources NAOM.",
+    "robots": "noindex,nofollow"
+  },
+  {
+    "file": "bibliotheque/index.html",
+    "route": "/bibliotheque/",
+    "title": "Bibliothèque · NAOM",
+    "description": "Tests, parcours, protocoles, formations et articles NAOM : découvre les ressources et les accompagnements dans l’application.",
+    "robots": "noindex,nofollow"
+  },
+  {
+    "file": "bibliotheque/mes-sources-de-joie/index.html",
+    "route": "/bibliotheque/mes-sources-de-joie/",
+    "title": "Retrouver ce qui me donne de la joie · NAOM",
+    "description": "Un accompagnement conversationnel pour explorer ce qui te fait vibrer.",
+    "robots": "noindex,nofollow"
+  },
+  {
+    "file": "bibliotheque/place-pour-moi/index.html",
+    "route": "/bibliotheque/place-pour-moi/",
+    "title": "Quelle place reste-t-il pour moi ? · NAOM",
+    "description": "Un test de réflexion gratuit pour explorer ses envies et ses besoins.",
+    "robots": "noindex,nofollow"
+  },
+  {
+    "file": "bibliotheque/programmation-2027/index.html",
+    "route": "/bibliotheque/programmation-2027/",
+    "title": "Programmation 2027 · NAOM",
+    "description": "Les thèmes envisagés pour les parcours signature NAOM en 2027.",
+    "robots": "noindex,nofollow"
+  },
+  {
+    "file": "bibliotheque/retrouver-la-joie/index.html",
+    "route": "/bibliotheque/retrouver-la-joie/",
+    "title": "Choisir la vie · NAOM",
+    "description": "Faire de la place à tes aspirations, une petite expérience à la fois.",
+    "robots": "noindex,nofollow"
+  },
+  {
+    "file": "carnets/apprendre-aimer-langages-amour/index.html",
+    "route": "/carnets/apprendre-aimer-langages-amour/",
+    "title": "Apprendre à aimer : et si nous n’exprimions pas tous l’affection de la même façon ? · NAOM",
+    "description": "Explorer les mots, les gestes et les attentions qui nous touchent, sans réduire l’amour à une étiquette.",
+    "robots": "noindex,nofollow"
+  },
+  {
+    "file": "carnets/choisir-de-vivre/index.html",
+    "route": "/carnets/choisir-de-vivre/",
+    "title": "Choisir de vivre, un jour à la fois · NAOM",
+    "description": "L’organisation au service de la vie : retrouver de la place pour ses aspirations, ses relations et sa joie.",
+    "robots": "noindex,nofollow"
+  },
+  {
+    "file": "carnets/index.html",
+    "route": "/carnets/",
+    "title": "Les Carnets de NAOM · NAOM",
+    "description": "Articles sur la charge mentale, les fonctions exécutives, la vie familiale, les relations et l’épanouissement.",
+    "robots": "noindex,nofollow"
+  },
+  {
+    "file": "carnets/matins-avec-les-enfants/index.html",
+    "route": "/carnets/matins-avec-les-enfants/",
+    "title": "Retrouver des matins plus paisibles avec les enfants · NAOM",
+    "description": "Des préparatifs plus simples pour laisser davantage de place aux rires et à la complicité.",
+    "robots": "noindex,nofollow"
+  },
+  {
+    "file": "carnets/oser-sa-singularite/index.html",
+    "route": "/carnets/oser-sa-singularite/",
+    "title": "Oser sa singularité sans passer sa vie à donner le change · NAOM",
+    "description": "Reconnaître ses préférences, ses ressources et ses besoins pour faire des choix qui nous ressemblent.",
+    "robots": "noindex,nofollow"
+  },
+  {
+    "file": "carnets/quand-le-repos-devient-une-tache/index.html",
+    "route": "/carnets/quand-le-repos-devient-une-tache/",
+    "title": "Quand même le repos devient une tâche · NAOM",
+    "description": "Retrouver le plaisir d’un temps libre sans devoir d’abord choisir le moment parfait.",
+    "robots": "noindex,nofollow"
+  },
+  {
+    "file": "carnets/quand-organiser-sa-vie-empeche-de-vivre/index.html",
+    "route": "/carnets/quand-organiser-sa-vie-empeche-de-vivre/",
+    "title": "Quand organiser sa vie empêche de la vivre · NAOM",
+    "description": "Et si le problème n’était pas ton manque d’organisation, mais la place que l’organisation a prise dans ta vie ?",
+    "robots": "noindex,nofollow"
+  },
+  {
+    "file": "carnets/sautoriser-a-rever/index.html",
+    "route": "/carnets/sautoriser-a-rever/",
+    "title": "S’autoriser à rêver, avant de chercher comment tout organiser · NAOM",
+    "description": "Préparer des vacances ou un projet en commençant par ce qui te donne envie, plutôt que par toutes les contraintes.",
+    "robots": "noindex,nofollow"
+  },
+  {
+    "file": "chretien/index.html",
+    "route": "/chretien/",
+    "title": "NAOM Chrétien — Une foi qui habite ton quotidien",
+    "description": "Découvre le mode chrétien facultatif de NAOM : lecture biblique, prière, accompagnement du jeûne et parcours chrétiens.",
+    "robots": "noindex,nofollow"
+  },
+  {
+    "file": "confidentialite/index.html",
+    "route": "/confidentialite/",
+    "title": "Comprendre ce que deviennent tes données · NAOM",
+    "description": "Des explications claires, distinctes pour le site public et l’application.",
+    "robots": "noindex,nofollow"
+  },
+  {
+    "file": "engagement/index.html",
+    "route": "/engagement/",
+    "title": "Ta vie privée t’appartient · NAOM",
+    "description": "La liberté de vivre commence aussi par la liberté de choisir ce que tu confies.",
+    "robots": "noindex,nofollow"
+  },
+  {
+    "file": "explorer/ados-et-etudiants/index.html",
+    "route": "/explorer/ados-et-etudiants/",
+    "title": "Ados et étudiants · NAOM",
+    "description": "Comprendre, apprendre et gagner en autonomie. Découvre les usages, exemples et réponses aux questions.",
+    "robots": "noindex,nofollow"
+  },
+  {
+    "file": "explorer/agenda-et-rappels/index.html",
+    "route": "/explorer/agenda-et-rappels/",
+    "title": "Agenda conversationnel · NAOM",
+    "description": "Un rendez-vous peut commencer par une simple phrase. Découvre les usages, exemples et réponses aux questions.",
+    "robots": "noindex,nofollow"
+  },
+  {
+    "file": "explorer/enfants/index.html",
+    "route": "/explorer/enfants/",
+    "title": "Enfants et histoires · NAOM",
+    "description": "Des histoires et des apprentissages qui respectent leur rythme. Découvre les usages, exemples et réponses aux questions.",
+    "robots": "noindex,nofollow"
+  },
+  {
+    "file": "explorer/famille/index.html",
+    "route": "/explorer/famille/",
+    "title": "Organisation familiale · NAOM",
+    "description": "Partager ce qui compte, plutôt que tout porter seul. Découvre les usages, exemples et réponses aux questions.",
+    "robots": "noindex,nofollow"
+  },
+  {
+    "file": "explorer/finances/index.html",
+    "route": "/explorer/finances/",
+    "title": "Des finances plus sereines · NAOM",
+    "description": "Garder ses repères sans porter toutes les échéances en tête. Découvre les usages, exemples et réponses aux questions.",
+    "robots": "noindex,nofollow"
+  },
+  {
+    "file": "explorer/index.html",
+    "route": "/explorer/",
+    "title": "Explorer NAOM · NAOM",
+    "description": "Explorer NAOM Découvrir à ton rythme Quatorze cartes pour découvrir les possibilités de NAOM. Chercher une carte Disponible Noter une idée Dépose une pensé",
+    "robots": "noindex,nofollow"
+  },
+  {
+    "file": "explorer/ma-vie-et-memoire/index.html",
+    "route": "/explorer/ma-vie-et-memoire/",
+    "title": "Ma vie et mémoire · NAOM",
+    "description": "Toutes les dimensions de ta vie, sans devoir tout garder en tête. Découvre les usages, exemples et réponses aux questions.",
+    "robots": "noindex,nofollow"
+  },
+  {
+    "file": "explorer/noter-une-idee/index.html",
+    "route": "/explorer/noter-une-idee/",
+    "title": "Capter une idée · NAOM",
+    "description": "Une pensée qui arrive au mauvais moment mérite quand même une place. Découvre les usages, exemples et réponses aux questions.",
+    "robots": "noindex,nofollow"
+  },
+  {
+    "file": "explorer/notes-et-documents/index.html",
+    "route": "/explorer/notes-et-documents/",
+    "title": "Notes et documents · NAOM",
+    "description": "Tes informations deviennent des ressources que tu peux réutiliser. Découvre les usages, exemples et réponses aux questions.",
+    "robots": "noindex,nofollow"
+  },
+  {
+    "file": "explorer/outils-pratiques/index.html",
+    "route": "/explorer/outils-pratiques/",
+    "title": "Outils pratiques · NAOM",
+    "description": "De petites aides, au bon moment. Découvre les usages, exemples et réponses aux questions.",
+    "robots": "noindex,nofollow"
+  },
+  {
+    "file": "explorer/parcours-et-protocoles/index.html",
+    "route": "/explorer/parcours-et-protocoles/",
+    "title": "Parcours et protocoles · NAOM",
+    "description": "Des accompagnements immersifs à vivre dans NAOM. Découvre les usages, exemples et réponses aux questions.",
+    "robots": "noindex,nofollow"
+  },
+  {
+    "file": "explorer/retrouver-une-note/index.html",
+    "route": "/explorer/retrouver-une-note/",
+    "title": "Retrouver ses contenus · NAOM",
+    "description": "Retrouver une information sans refaire tout le chemin dans ta tête. Découvre les usages, exemples et réponses aux questions.",
+    "robots": "noindex,nofollow"
+  },
+  {
+    "file": "explorer/sante/index.html",
+    "route": "/explorer/sante/",
+    "title": "Prendre soin de ma santé · NAOM",
+    "description": "Retrouver les informations utiles au moment du rendez-vous. Découvre les usages, exemples et réponses aux questions.",
+    "robots": "noindex,nofollow"
+  },
+  {
+    "file": "explorer/synchronisation/index.html",
+    "route": "/explorer/synchronisation/",
+    "title": "Continuer sur tes appareils · NAOM",
+    "description": "Retrouver le fil en passant du téléphone à l’ordinateur. Découvre les usages, exemples et réponses aux questions.",
+    "robots": "noindex,nofollow"
+  },
+  {
+    "file": "explorer/tempos/index.html",
+    "route": "/explorer/tempos/",
+    "title": "Les Tempos · NAOM",
+    "description": "À chacun son rythme, à chacun son tempo ! Découvre les usages, exemples et réponses aux questions.",
+    "robots": "noindex,nofollow"
+  },
+  {
+    "file": "formations/index.html",
+    "route": "/formations/",
+    "title": "Formations accompagnées par NAOM — Apprendre à ton rythme",
+    "description": "Découvre les formations multimédias dans NAOM : modules, sous-modules, vidéos, audios, PDF et accompagnement conversationnel.",
+    "robots": "noindex,nofollow"
+  },
+  {
+    "file": "galerie/index.html",
+    "route": "/galerie/",
+    "title": "Galerie · NAOM",
+    "description": "Galerie de composants Les formes de NAOM Change l’univers, coupe les animations, ouvre une carte et essaie les contrôles. Boutons et liens Des gestes simpl",
+    "robots": "noindex,nofollow"
+  },
+  {
+    "file": "grandissons/index.html",
+    "route": "/grandissons/",
+    "title": "Qu’aimerais-tu trouver dans NAOM ? · NAOM",
+    "description": "Une envie, un besoin ou une difficulté suffit. Tu n’as pas à imaginer la solution technique.",
+    "robots": "noindex,nofollow"
+  },
+  {
+    "file": "index.html",
+    "route": "/",
+    "title": "NAOM — Une vie plus légère, un jour à la fois",
+    "description": "NAOM, une assistante intelligente du quotidien pour alléger la charge mentale.",
+    "robots": "noindex,nofollow"
+  },
+  {
+    "file": "legal/cgv/index.html",
+    "route": "/legal/cgv/",
+    "title": "Les conditions de ton abonnement · NAOM",
+    "description": "Brouillon pour un service numérique destiné aux particuliers.",
+    "robots": "noindex,nofollow"
+  },
+  {
+    "file": "legal/createurs/index.html",
+    "route": "/legal/createurs/",
+    "title": "Conditions des Créateurs — NAOM",
+    "description": "Projet de cadre de collaboration des Créateurs de NAOM : sélection, ressources, rémunération et responsabilités.",
+    "robots": "noindex,nofollow"
+  },
+  {
+    "file": "legal/index.html",
+    "route": "/legal/",
+    "title": "Les informations qui comptent · NAOM",
+    "description": "Retrouve les conditions d’utilisation, de vente et les informations relatives à la protection de tes données.",
+    "robots": "noindex,nofollow"
+  },
+  {
+    "file": "legal/mentions/index.html",
+    "route": "/legal/mentions/",
+    "title": "Qui édite NAOM ? · NAOM",
+    "description": "Identification de l’exploitant du site et de l’application.",
+    "robots": "noindex,nofollow"
+  },
+  {
+    "file": "partenaires/index.html",
+    "route": "/partenaires/",
+    "title": "Les Créateurs de NAOM · NAOM",
+    "description": "Crée des protocoles et parcours immersifs avec NAOM et prolonge ton expertise.",
+    "robots": "noindex,nofollow"
+  },
+  {
+    "file": "profils/adulte/index.html",
+    "route": "/profils/adulte/",
+    "title": "NAOM Adulte · NAOM",
+    "description": "Choisir la vie, plutôt que passer sa vie à la gérer. Découvre les possibilités de NAOM Adulte.",
+    "robots": "noindex,nofollow"
+  },
+  {
+    "file": "profils/enfant/index.html",
+    "route": "/profils/enfant/",
+    "title": "NAOM Enfant · NAOM",
+    "description": "Grandir, découvrir et apprendre dans la joie. Découvre les possibilités de NAOM Enfant.",
+    "robots": "noindex,nofollow"
+  },
+  {
+    "file": "profils/etudiant/index.html",
+    "route": "/profils/etudiant/",
+    "title": "NAOM Étudiant · NAOM",
+    "description": "Apprendre à ta manière. Avancer vers tes rêves. Découvre les possibilités de NAOM Étudiant.",
+    "robots": "noindex,nofollow"
+  }
+]

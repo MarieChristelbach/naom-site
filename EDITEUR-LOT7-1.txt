@@ -1,0 +1,20 @@
+NAOM — Lot 7.1 : éditeur corrigé
+
+Ouvrir index.html après extraction complète. Activer Mode édition.
+Les outils sont séparés en cinq groupes : Structure du texte, Typographie et couleurs,
+Listes et espacements, Historique, Sauvegarde et exportation.
+
+Texte normal remet le bloc sélectionné en Livvic, taille 1,125 rem (18 px avec une racine à 16 px),
+graisse normale, couleur neutre et hauteur de ligne 1,65. Paragraphe crée un vrai paragraphe
+et rétablit sa taille. Livvic change seulement la police. Effacer la mise en forme conserve les mots.
+Les retraits sont conservés dans le JSON et le HTML. Les identifiants de textes sont inchangés.
+Exporter chaque page reste recommandé : la persistance du stockage des fichiers locaux dépend du navigateur.
+
+Tests Chromium sur le HTML réel de la page Créateurs et toutes ses feuilles de style,
+avec stockage simulé (navigation locale bloquée par l'environnement de test) :
+Kalam/Livvic, gras, italique, titres et sous-titres, retour à 18 px, paragraphe,
+couleurs rose/bleu/brun/neutre, effacement des styles, listes à puces et numérotées,
+retraits, insertion de paragraphe, annulation/rétablissement, export JSON, HTML et global,
+récupération des modifications dans un DOM rechargé, absence de débordement horizontal de la barre à 390 px.
+La navigation réelle et la persistance sur l'ordinateur de Marie restent à valider.
+Aucun contenu HTML public, prix, service, déploiement ou fichier de l'application modifié.

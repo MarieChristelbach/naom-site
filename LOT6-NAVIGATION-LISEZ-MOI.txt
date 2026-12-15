@@ -1,0 +1,4 @@
+Révision navigation, 13 décembre 2026
+Base : NAOM-site-lot6-candidatures.zip. 53 pages conservées.
+Navigation : cinq menus dépliables, actions Abonnement et Mon espace, préférences sous le menu ; catégories de bibliothèque présélectionnées par paramètre format. Page chrétienne : illustration chretien-tempo-jeune.png. Créateurs : normalisation des tailles de texte et des listes ; trois descriptions d'accompagnements sur une colonne. Aucun changement rédactionnel ni raccordement externe.
+Contrôles : 2361 chemins de ressources et de navigation vérifiés sans fichier manquant ; syntaxe JS vérifiée ; tests Chromium via injection HTML/CSS/JS (menus, fermeture, largeur mobile, tailles des paragraphes). Accès direct au serveur local bloqué par l'environnement ; navigation réelle et filtre à confirmer dans le navigateur de Marie. L'éditeur de textes n'a pas été modifié dans ce lot ; problème de réversibilité des styles toujours ouvert.
