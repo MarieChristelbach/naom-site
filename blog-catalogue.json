@@ -1,0 +1,100 @@
+[
+  {
+    "id": "choisir-de-vivre",
+    "title": "Choisir de vivre, un jour à la fois",
+    "category": "Philosophie",
+    "themes": [
+      "Oppression organisationnelle",
+      "Liberté de choisir",
+      "Joie de vivre"
+    ],
+    "description": "Pourquoi l’organisation devrait nous rendre du temps pour vivre.",
+    "image": "3e83f8a0bb471f39.png",
+    "url": "carnets/choisir-de-vivre/index.html",
+    "publication": "draft"
+  },
+  {
+    "id": "quand-organiser-sa-vie-empeche-de-vivre",
+    "title": "Quand organiser sa vie empêche de la vivre",
+    "category": "Charge mentale",
+    "themes": [
+      "Oppression organisationnelle",
+      "Charge mentale",
+      "Liberté de choisir"
+    ],
+    "description": "Et si le problème n’était pas ton manque d’organisation, mais la place que l’organisation a prise dans ta vie ?",
+    "image": "ecb9eb402f46770b.png",
+    "url": "carnets/quand-organiser-sa-vie-empeche-de-vivre/index.html",
+    "publication": "draft"
+  },
+  {
+    "id": "matins-avec-les-enfants",
+    "title": "Retrouver des matins plus paisibles avec les enfants",
+    "category": "Vie familiale",
+    "themes": [
+      "Parentalité",
+      "Vie familiale",
+      "Organisation domestique"
+    ],
+    "description": "Des préparatifs plus simples pour laisser davantage de place aux rires et à la complicité.",
+    "image": "62d300ee2eb0b24e.png",
+    "url": "carnets/matins-avec-les-enfants/index.html",
+    "publication": "draft"
+  },
+  {
+    "id": "quand-le-repos-devient-une-tache",
+    "title": "Quand même le repos devient une tâche",
+    "category": "Énergie et repos",
+    "themes": [
+      "Énergie et repos",
+      "Prise de décision",
+      "Passions et créativité"
+    ],
+    "description": "Retrouver le plaisir d’un temps libre sans devoir d’abord choisir le moment parfait.",
+    "image": "e68f4f06eaee19a1.png",
+    "url": "carnets/quand-le-repos-devient-une-tache/index.html",
+    "publication": "draft"
+  },
+  {
+    "id": "apprendre-aimer-langages-amour",
+    "title": "Apprendre à aimer : et si nous n’exprimions pas tous l’affection de la même façon ?",
+    "category": "Relations",
+    "themes": [
+      "Couple",
+      "Communication",
+      "Relations sociales"
+    ],
+    "description": "Explorer les mots, les gestes et les attentions qui nous touchent, sans réduire l’amour à une étiquette.",
+    "image": "f08203686394a7dc.png",
+    "url": "carnets/apprendre-aimer-langages-amour/index.html",
+    "publication": "draft"
+  },
+  {
+    "id": "sautoriser-a-rever",
+    "title": "S’autoriser à rêver, avant de chercher comment tout organiser",
+    "category": "Projets et passions",
+    "themes": [
+      "Projets et aspirations",
+      "Passions et créativité",
+      "Liberté de choisir"
+    ],
+    "description": "Préparer des vacances ou un projet en commençant par ce qui te donne envie, plutôt que par toutes les contraintes.",
+    "image": "d7af187ffdc21d21.png",
+    "url": "carnets/sautoriser-a-rever/index.html",
+    "publication": "draft"
+  },
+  {
+    "id": "oser-sa-singularite",
+    "title": "Oser sa singularité sans passer sa vie à donner le change",
+    "category": "Singularité",
+    "themes": [
+      "Singularité",
+      "Connaissance de soi",
+      "Neuro-atypies"
+    ],
+    "description": "Reconnaître ses préférences, ses ressources et ses besoins pour faire des choix qui nous ressemblent.",
+    "image": "5612a3adbd66a34d.png",
+    "url": "carnets/oser-sa-singularite/index.html",
+    "publication": "draft"
+  }
+]

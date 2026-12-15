@@ -1,0 +1,70 @@
+/* Lot 7.2 — page Créateurs uniquement. Les textes, le formulaire et les clés d'édition sont préservés. */
+.creator-redesign{--cr-text:var(--ink,#403d38);--cr-river:#426e65;--cr-rose:#ac505b;--cr-card:#fffaf6;--cr-line:#dbc9bd;--cr-soft:#f5e8e2;--cr-green:#e8eee3;color:var(--cr-text);font-family:Livvic,Arial,sans-serif;overflow-wrap:break-word}
+body[data-theme=nocturne] .creator-redesign{--cr-river:#acd5c7;--cr-rose:#f4b0b0;--cr-card:#263937;--cr-line:#50645e;--cr-soft:#352f31;--cr-green:#263c38}
+.creator-redesign .creator-hero{display:flex;align-items:center;justify-content:center;gap:clamp(1rem,5vw,4rem);text-align:left;padding:clamp(2.5rem,5vw,4.5rem) max(1.25rem,calc((100% - 1100px)/2));min-height:0}
+.creator-redesign .creator-hero>div{flex:1;min-width:0;max-width:760px;text-align:left}
+.creator-redesign .creator-hero h1{font-size:clamp(2rem,4vw,3.55rem);text-align:left;letter-spacing:.025em;line-height:1.16;margin:.6rem 0 1.15rem;overflow-wrap:normal}
+.creator-redesign .creator-hero .eyebrow{font-size:.95rem;margin:0;text-align:left}
+.creator-redesign .creator-hero :is(p,div[data-naom-rich]){text-align:left;max-width:660px;margin:0 0 1.1rem}
+.creator-redesign .creator-hero .actions{display:flex;align-items:center;justify-content:flex-start;flex-wrap:wrap;gap:.8rem;margin-top:1.35rem}
+.creator-redesign .creator-hero .creator-deco{width:clamp(115px,20vw,245px);max-width:100%;height:auto;max-height:255px;flex-shrink:0;object-fit:contain}
+.creator-redesign .section{padding:clamp(2.1rem,4.5vw,3.6rem) 1.25rem;min-height:0}
+.creator-redesign .creator-inner{max-width:1040px;margin:0 auto;text-align:left;min-width:0}
+.creator-redesign .creator-inner>h2{max-width:880px;margin:0 0 1.35rem;line-height:1.28;font-size:clamp(1.45rem,2.4vw,2.15rem);font-weight:500;letter-spacing:.035em;text-align:left;color:var(--cr-river)}
+.creator-redesign .creator-inner h3{font-size:1.32rem;line-height:1.32;letter-spacing:normal;text-transform:none;text-align:left;color:var(--cr-river);font-weight:650;margin:0 0 .7rem;max-width:none}
+.creator-redesign .creator-inner :is(p,div[data-naom-rich]){text-align:left;max-width:100%;min-width:0;overflow-wrap:break-word}
+.creator-redesign .creator-inner :is(p,div[data-naom-rich],li):not([class*="edit-"]){font-size:1.125rem!important;line-height:1.65!important;letter-spacing:normal;text-transform:none;color:var(--cr-text);font-weight:400}
+.creator-redesign .creator-inner p,.creator-redesign .creator-inner>div[data-naom-rich]{margin:0 0 1rem}
+.creator-redesign .creator-inner div[data-naom-rich] p{margin:0 0 1rem!important}
+.creator-redesign .creator-inner div[data-naom-rich] p:last-child{margin-bottom:0!important}
+.creator-redesign .creator-inner :is(ul,ol){padding-inline-start:1.5rem;margin:.5rem 0 1rem;list-style-position:outside;text-align:left}
+.creator-redesign .creator-inner ul{list-style-type:disc}
+.creator-redesign .creator-inner li{display:list-item;margin:.35rem 0}
+.creator-redesign .creator-inner .creator-kalam{font-family:Kalam,Livvic,sans-serif!important;color:var(--cr-rose);font-size:1.2rem!important;line-height:1.5!important}
+.creator-redesign .creator-reading-panel{max-width:850px;padding:1.4rem clamp(1rem,3vw,2rem);background:var(--cr-card);border-left:3px solid #adbb9d;border-radius:0 12px 12px 0;margin:0 0 1.65rem;min-width:0}
+.creator-redesign .creator-reading-panel>:last-child{margin-bottom:0!important}
+.creator-redesign .creator-policy .creator-reading-panel{border-left-color:#f6938d}
+.creator-redesign .creator-policy .creator-inner>h3{margin:1.5rem 0 .8rem}
+.creator-redesign .creator-policy .creator-tree{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start;gap:.75rem;margin:.8rem 0 1.3rem}
+.creator-redesign .creator-tree details{min-width:0;background:var(--cr-card);border:1px solid var(--cr-line);padding:.8rem 1rem;border-radius:9px}
+.creator-redesign .creator-tree summary{font-size:1.05rem;font-weight:650;color:var(--cr-river);line-height:1.5;overflow-wrap:break-word}
+.creator-redesign .creator-tree details>p,.creator-redesign .creator-tree details>div[data-naom-rich]{margin:.6rem 0 0!important}
+.creator-redesign .profile-example{display:flex;align-items:center;gap:clamp(1rem,4vw,3rem);margin:0;max-width:100%}
+.creator-redesign .profile-example>div{flex:1;min-width:0;max-width:770px}
+.creator-redesign .profile-example .creator-deco{width:clamp(100px,17vw,190px);height:auto;max-height:195px;object-fit:contain;flex-shrink:0}
+.creator-redesign .profile-example blockquote{font-family:Kalam,Livvic,sans-serif;font-size:1.3rem;line-height:1.55;color:var(--cr-rose);border:0;background:none;margin:1.15rem 0;padding:0;text-align:left}
+.creator-redesign .creator-tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start;gap:1rem;margin:1rem 0 1.5rem;min-width:0}
+.creator-redesign .creator-tile{min-width:0;max-width:none;width:auto;height:auto;display:block;align-self:stretch;text-align:left;background:var(--cr-card);border:1px solid var(--cr-line);border-radius:12px;padding:1.35rem clamp(1rem,2.8vw,1.65rem);box-shadow:2px 3px 12px #5a453708;overflow:visible}
+.creator-redesign .creator-tile :is(p,div[data-naom-rich]):last-child{margin-bottom:0!important}
+.creator-redesign .creator-tile h3{margin:0 0 .75rem;font-size:1.3rem;line-height:1.35;font-weight:650;color:var(--cr-river)}
+.creator-redesign .creator-tile .button{margin:1rem 0 0;align-self:flex-start}
+.creator-redesign .creator-formats{grid-template-columns:1fr;gap:1.15rem;max-width:850px}
+.creator-redesign .creator-formats .creator-tile{padding:1.4rem clamp(1rem,3vw,2rem);border-left:4px solid #adbb9d}
+.creator-redesign .creator-formats .creator-tile:nth-child(2){border-left-color:#f6938d}
+.creator-redesign .creator-formats .creator-tile:nth-child(3){border-left-color:#d9ae88}
+.creator-redesign .creator-formats .creator-tile h3{font-size:1.55rem;margin:0 0 1rem}
+.creator-redesign .creator-formats [data-naom-rich]{margin:0;max-width:75ch}
+.creator-redesign .creator-offerings .creator-inner>p,.creator-redesign .creator-offerings .creator-inner>div[data-naom-rich]{max-width:850px}
+.creator-redesign .creator-benefits .creator-reading-panel{margin-top:1.65rem;border-left-color:#f6938d}
+.creator-redesign .creator-benefits .creator-tile:nth-child(1){background:var(--cr-green)}
+.creator-redesign .creator-benefits .creator-tile:nth-child(2){background:var(--cr-soft)}
+.creator-redesign .creator-inspiration .creator-tiles{grid-template-columns:repeat(3,minmax(0,1fr))}
+.creator-redesign .creator-trust .creator-reading-panel{margin-bottom:0}
+.creator-redesign .creator-reciprocity .creator-reading-panel{border-left-color:#d9ae88;margin-bottom:0}
+.creator-redesign .creator-form{max-width:850px;margin:0;padding:0;border:0;background:transparent;gap:1.15rem}
+.creator-redesign .creator-form fieldset{background:var(--cr-card);padding:1.3rem clamp(.8rem,3vw,1.5rem);border-color:var(--cr-line);border-radius:12px;gap:1rem;min-width:0}
+.creator-redesign .creator-form legend{font-family:Livvic,sans-serif;font-size:1.22rem;font-weight:650;color:var(--cr-river);padding:0 .45rem;max-width:100%;white-space:normal}
+.creator-redesign .creator-form label{font-size:1rem;line-height:1.5;min-width:0;max-width:100%;text-align:left;overflow-wrap:break-word}
+.creator-redesign .creator-form :is(input:not([type=checkbox]),textarea,select){min-width:0;max-width:100%;border:1px solid var(--cr-line);background:var(--bg);color:var(--cr-text);font-size:1rem}
+.creator-redesign .creator-form .creator-check{display:flex;gap:.65rem;align-items:flex-start;font-weight:400}
+.creator-redesign .creator-form .creator-check input{flex:0 0 1.2rem;width:1.2rem;height:1.2rem;accent-color:#527f76;margin:.2rem 0 0}
+.creator-redesign .creator-form .creator-check span{flex:1;min-width:0;font-size:1rem;line-height:1.55}
+.creator-redesign .creator-form .creator-agreement{padding:.8rem 0;border-bottom:1px solid var(--cr-line)}
+.creator-redesign .creator-form .creator-agreement:last-child{border-bottom:0}
+.creator-redesign .creator-form .creator-tree{display:grid;grid-template-columns:1fr;gap:.6rem}
+.creator-redesign .creator-form [data-status]:empty{display:none}
+.creator-redesign .creator-form :is(input,textarea,select):focus-visible,.creator-redesign summary:focus-visible{outline:2px solid #6a928a;outline-offset:3px}
+.creator-redesign .creator-inner .button{max-width:100%;white-space:normal;overflow-wrap:break-word;text-align:center}
+@media(max-width:720px){.creator-redesign .creator-hero{flex-direction:column;text-align:center;padding:2.25rem 1.1rem;gap:1rem}.creator-redesign .creator-hero>div,.creator-redesign .creator-hero h1,.creator-redesign .creator-hero :is(p,div[data-naom-rich]),.creator-redesign .creator-hero .eyebrow{text-align:center}.creator-redesign .creator-hero .actions{justify-content:center}.creator-redesign .creator-hero .creator-deco{width:140px}.creator-redesign .creator-inner>h2{font-size:1.5rem}.creator-redesign .creator-tiles,.creator-redesign .creator-inspiration .creator-tiles,.creator-redesign .creator-policy .creator-tree{grid-template-columns:minmax(0,1fr)}.creator-redesign .profile-example{flex-direction:column;align-items:flex-start}.creator-redesign .profile-example .creator-deco{width:100px;align-self:center}.creator-redesign .section{padding:2rem 1.1rem}.creator-redesign .creator-form fieldset{padding:1rem .75rem}.creator-redesign .creator-reading-panel{padding:1rem}.creator-redesign .creator-form .creator-tree details{padding:.7rem}.creator-redesign .creator-inner :is(p,div[data-naom-rich],li):not([class*="edit-"]){font-size:1.0625rem!important}}
+
+.creator-redesign .creator-reading-panel ul,.creator-redesign .creator-tile [data-naom-rich] ul{margin:.35rem 0 1rem 1.15rem;padding-left:1rem;max-width:75ch}.creator-redesign .creator-reading-panel li,.creator-redesign .creator-tile [data-naom-rich] li{margin:0 0 .35rem}.creator-redesign .creator-reading-panel p + ul,.creator-redesign .creator-tile [data-naom-rich] p + ul{margin-top:-.25rem}.creator-redesign .creator-policy .creator-reading-panel p{max-width:75ch}.creator-redesign .creator-policy .creator-reading-panel .creator-kalam{margin-top:1rem}
