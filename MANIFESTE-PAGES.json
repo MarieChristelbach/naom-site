@@ -341,5 +341,12 @@
     "title": "NAOM Étudiant · NAOM",
     "description": "Apprendre à ta manière. Avancer vers tes rêves. Découvre les possibilités de NAOM Étudiant.",
     "robots": "noindex,nofollow"
+  },
+  {
+    "file": "profils/neuro-atypique/index.html",
+    "route": "/profils/neuro-atypique/",
+    "title": "NAOM Neuro-atypique · NAOM",
+    "description": "TDA, TDAH, TSA, hypersensibilité : NAOM su0027adapte à ton fonctionnement, allège ta charge mentale et connaît les crises autistiques.",
+    "robots": "noindex,nofollow"
   }
 ]
