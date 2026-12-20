@@ -45,3 +45,18 @@
  /* === Bouton WhatsApp dans le panneau du chat, sur toutes les pages === */
  if(panel){const waP=document.createElement('p');const waA=document.createElement('a');waA.href=wa('Bonjour Marie ! J\u2019ai une question au sujet de NAOM \ud83d\udc22 :');waA.textContent='\u00c9crire \u00e0 Marie sur WhatsApp \u2197';waA.target='_blank';waA.rel='noopener';waA.style.fontWeight='700';waP.appendChild(waA);panel.appendChild(waP);const humP=document.createElement('p');humP.className='muted';humP.textContent='Marie est une vraie personne : elle ne répond pas à la seconde, mais au plus vite, en général sous 48 h. Le chat NAOM, lui, répond à la plupart des questions tout de suite.';panel.appendChild(humP)}
 })();
+// (20-12) Le bouton cadeau dans la navigation de toutes les pages :
+// « J'offre une loutre ! » à côté de « Adopte une loutre ! », en rose complémentaire.
+(function(){
+ document.querySelectorAll('.nav-actions').forEach(function(actions){
+  var adopt=actions.querySelector('.nav-adopt');
+  if(!adopt||actions.querySelector('.nav-offre'))return;
+  var offre=document.createElement('a');
+  offre.className='button nav-adopt nav-offre';
+  offre.href=adopt.getAttribute('href').indexOf('abonnements')>-1?adopt.getAttribute('href').replace('abonnements','offrir'):'./offrir/';
+  offre.textContent='J\u2019offre une loutre !';
+  offre.style.background='#C24A72';
+  offre.style.marginLeft='6px';
+  adopt.parentNode.insertBefore(offre,adopt.nextSibling);
+ });
+})();
