@@ -53,7 +53,9 @@
   if(!adopt||actions.querySelector('.nav-offre'))return;
   var offre=document.createElement('a');
   offre.className='button nav-adopt nav-offre';
-  var pref=location.pathname.replace(/\/+$/,'').split('/').filter(function(s){return s!==''}).length>1?'../':'';
+  var sonde=document.querySelector('.nav-panel a');
+  var m=sonde&&sonde.getAttribute('href').match(/^((?:\.\.\/)+)/);
+  var pref=m?m[1]:'';
   offre.href=pref+'offrir/';
   if(location.pathname.indexOf('/offrir/')>-1){adopt.setAttribute('href',pref+'abonnements/');}
   offre.textContent='J\u2019offre une loutre !';
