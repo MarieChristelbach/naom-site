@@ -58,7 +58,7 @@
   var pref=m?m[1]:'';
   offre.href=pref+'offrir/';
   if(location.pathname.indexOf('/offrir/')>-1){adopt.setAttribute('href',pref+'abonnements/');}
-  offre.textContent='J\u2019offre une loutre !';
+  offre.textContent='Offrir NAOM';
   offre.style.background='#C24A72';
   offre.style.marginLeft='6px';
   adopt.parentNode.insertBefore(offre,adopt.nextSibling);
