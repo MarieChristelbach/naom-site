@@ -64,3 +64,23 @@
   adopt.parentNode.insertBefore(offre,adopt.nextSibling);
  });
 })();
+// (20-12) Le bandeau tournant du test gratuit + la grande phrase allégée, sur toutes les pages.
+(function(){
+ // 1) alléger la grande phrase du bandeau d'accroche
+ var cible=null;
+ document.querySelectorAll('p,h1,h2,h3,span,div').forEach(function(e){
+  if(!cible&&e.children.length===0&&/subir la charge/i.test(e.textContent))cible=e;
+ });
+ if(cible){cible.textContent='Arrêter avec la charge mentale et l\u2019oppression organisationnelle, une vie plus douce et plus légère.';}
+ // 2) le bandeau tournant doucement : le test gratuit, hyper visible
+ var main=document.querySelector('#contenu');
+ if(main&&!document.getElementById('naom-bandeau')){
+  var st=document.createElement('style');
+  st.textContent='@keyframes naom-defile{from{transform:translateX(0)}to{transform:translateX(-50%)}}#naom-bandeau{overflow:hidden;background:#EAF2E6;border-bottom:1px solid #CDE3CB;padding:14px 0;white-space:nowrap}#naom-bandeau .piste{display:inline-block;animation:naom-defile 38s linear infinite}#naom-bandeau:hover .piste{animation-play-state:paused}.reduce-motion #naom-bandeau .piste{animation:none}#naom-bandeau b{font-size:17px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#5B7B5A}';
+  var b=document.createElement('div');b.id='naom-bandeau';
+  var msg='\uD83C\uDF81 Teste NAOM gratuitement : 10 \u00E9changes offerts \u00B7 quiz et parcours offerts \u00B7 sans achat \uD83C\uDF3F ';
+  b.innerHTML='<div class="piste"><b>'+(msg+msg+msg)+(msg+msg+msg)+'</b></div>';
+  main.insertBefore(b,main.firstChild);
+  document.head.appendChild(st);
+ }
+})();
