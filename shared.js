@@ -15,3 +15,18 @@
  const answer=q=>{const s=normalize(q);if(/zdr|entrainement/.test(s))return ["Le ZDR concerne la conservation des requêtes éligibles après traitement. Le refus de l’entraînement est distinct. Le périmètre NAOM reste à confirmer.","/confidentialite/"];if(/parcours|protocole|premier test/.test(s))return ["Le premier parcours signature est prévu offert après le premier test, même sans abonnement. Les accès immersifs restent à raccorder.","/bibliotheque/"];if(/prix|tarif|abonn|credit|payer|offre|combien|famille|profil/.test(s))return ['NAOM suit ton foyer : un profil est à 9,90 € par mois, deux profils à 8 € par profil, trois à 6 € par profil, et 5 € par profil dès le quatrième. Le semestriel revient à 49,90 € par profil pour six mois et l’annuel à 99,90 € par profil pour douze mois, avec les mêmes paliers dégressifs. Un parcours est offert à toutes et à tous avant l’achat, trois au choix avec le semestriel, douze avec l’annuel. Retrouve le calculateur et les formules sur la page Abonnements.','/abonnements/'];if(/donnee|confiden|prive|zdr|secur|synchron/.test(s))return ['La page Confidentialité distingue les données de cette prévisualisation, le stockage local, les services distants et l’IA. Les modalités finales restent à valider.','/confidentialite/'];if(/note|idee|oubli|memoire/.test(s))return ['NAOM peut aider à noter une idée et retrouver des notes. La carte de découverte explique les limites de cette fonction.','/explorer/noter-une-idee/'];if(/agenda|temps|rappel|rendez/.test(s))return ['L’application comprend un agenda, des tâches et des rappels. Consulte la carte pour voir les conditions d’utilisation.','/explorer/agenda-et-rappels/'];if(/pause|repos|energie|habitude/.test(s))return ['Les tempos et habitudes peuvent accompagner un moment de pause à ton rythme.','/explorer/tempos/'];if(/aide|probleme|install|micro|voix/.test(s))return ['Les premières réponses vérifiées sont dans Assistance. Le contact humain sera ajouté avant la publication.','/assistance/'];return ['Je n’ai pas encore de réponse vérifiée à cette question. Tu peux explorer les cartes et la FAQ ; une assistance humaine sera raccordée avant la publication.','/assistance/']};
  document.querySelector('#chat-form').addEventListener('submit',e=>{e.preventDefault();const input=document.querySelector('#chat-input'),[response,url]=answer(input.value);result.replaceChildren();const question=document.createElement('p');question.textContent='Ta question : '+input.value;const p=document.createElement('p');p.textContent=response;const a=document.createElement('a');a.href=window.naomRoute(url);a.textContent='En savoir plus ↗';result.append(question,p,a);input.value=''});
 })();
+// (20-12) Le bouton cadeau dans la navigation de toutes les pages :
+// « J'offre une loutre ! » à côté de « Adopte une loutre ! », en rose complémentaire.
+(function(){
+ document.querySelectorAll('.nav-actions').forEach(function(actions){
+  var adopt=actions.querySelector('.nav-adopt');
+  if(!adopt||actions.querySelector('.nav-offre'))return;
+  var offre=document.createElement('a');
+  offre.className='button nav-adopt nav-offre';
+  offre.href=adopt.getAttribute('href').indexOf('abonnements')>-1?adopt.getAttribute('href').replace('abonnements','offrir'):'./offrir/';
+  offre.textContent='J\u2019offre une loutre !';
+  offre.style.background='#C24A72';
+  offre.style.marginLeft='6px';
+  adopt.parentNode.insertBefore(offre,adopt.nextSibling);
+ });
+})();
