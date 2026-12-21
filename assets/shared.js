@@ -39,9 +39,11 @@
 
  /* === Rendu d'une réponse : une vraie discussion, bulles qui montent, persistante === */
  const bulleStyle=document.createElement('style');
- bulleStyle.textContent='#chat-result{display:flex;flex-direction:column;gap:10px;max-height:46vh;overflow-y:auto;padding:4px 2px}'
-  +'.naom-q{align-self:flex-end;background:#FBEEE3;border:1px solid #F2DCC8;border-radius:1rem 1rem .25rem 1rem;padding:.7rem 1rem;margin:0;box-shadow:4px 6px 14px #685a4b11;max-width:88%}'
-  +'.naom-a{align-self:flex-start;background:#EEF6EC;border:1px solid #DCEAD9;border-radius:1rem 1rem 1rem .25rem;padding:.7rem 1rem;margin:0;box-shadow:4px 6px 14px #685a4b11;max-width:88%;line-height:1.55}'
+ bulleStyle.textContent='.chat-panel{display:flex;flex-direction:column;overflow:hidden!important}'
+  +'#chat-result{display:flex;flex-direction:column;gap:10px;flex:1 1 auto;min-height:110px;overflow-y:auto;padding:4px 2px;margin:4px 0}'
+  +'#chat-panel .muted{display:none!important}'
+  +'.naom-q{align-self:flex-end;background:#FBEEE3;border:1px solid #F2DCC8;border-radius:1rem 1rem .25rem 1rem;padding:.7rem 1rem;margin:0;box-shadow:4px 6px 14px #685a4b11;max-width:88%;color:#4A3B28}'
+  +'.naom-a{align-self:flex-start;background:#EEF6EC;border:1px solid #DCEAD9;border-radius:1rem 1rem 1rem .25rem;padding:.7rem 1rem;margin:0;box-shadow:4px 6px 14px #685a4b11;max-width:88%;line-height:1.55;color:#4A3B28}'
   +'.naom-a a{font-weight:700;color:#5B7B5A}'
   +'.demo-user{background:#FBEEE3!important;border-color:#F2DCC8!important}'
   +'.demo-naom :is(p,div:where([data-naom-rich])){background:#EEF6EC!important;border-color:#DCEAD9!important}'
@@ -58,6 +60,8 @@
  if(panel){const waP=document.createElement('p');const waA=document.createElement('a');waA.href=wa('Bonjour Marie ! J\u2019ai une question au sujet de NAOM \uD83D\uDC22 :');waA.textContent='Envoyer un message à Marie \u2197';waA.target='_blank';waA.rel='noopener';waA.style.fontWeight='700';waP.appendChild(waA);panel.appendChild(waP)}
  /* === La phrase anxiogène de sécurité (page assistance) : retirée === */
  document.querySelectorAll('p,li').forEach(function(e){if(/suspectes un problème de sécurité/.test(e.textContent)){var d=e.closest('details');(d||e).remove()}});
+ /* === Dans le panneau : ne garder que la discussion, le champ et le lien vers Marie === */
+ document.querySelectorAll('#chat-panel p').forEach(function(p){if(p.querySelector('a[href*="assistance"]'))p.remove()});
 })();
 // (20-12) Le bouton cadeau dans la navigation de toutes les pages :
 // « J'offre une loutre ! » à côté de « Adopte une loutre ! », en rose complémentaire.
@@ -138,7 +142,7 @@
  st.textContent='#sound,#motion{display:none!important}'
   +'#theme{position:absolute!important;width:1px;height:1px;opacity:0;pointer-events:none}'
   +'#naom-theme{position:fixed;left:14px;bottom:14px;z-index:80;font-family:inherit}'
-  +'#naom-theme .pilule{display:inline-flex;align-items:center;gap:6px;background:#fff;border:1px solid #9bb9ae;border-radius:100px;padding:7px 15px;box-shadow:0 2px 8px rgba(0,0,0,.14);cursor:pointer;font-size:.8rem;font-weight:700;color:#3f5c52}'
+  +'#naom-theme .pilule{display:inline-flex;align-items:center;gap:6px;background:#EAF2E6;border:1px solid #9bb9ae;border-radius:100px;padding:7px 15px;box-shadow:0 2px 8px rgba(0,0,0,.14);cursor:pointer;font-size:.8rem;font-weight:700;color:#3f5c52}'
   +'#naom-theme .pilule::after{content:"\\25BE";font-size:.6rem;color:#5d7872}'
   +'#naom-theme .menu{display:none;position:absolute;bottom:calc(100% + 8px);left:0;background:#fff;border:1px solid #9bb9ae;border-radius:12px;padding:6px;box-shadow:0 8px 24px rgba(0,0,0,.16);min-width:120px}'
   +'#naom-theme.ouvert .menu{display:block}'
@@ -154,7 +158,19 @@
   var opts=[['enchante','Cute'],['epure','N\u00E9nuphar'],['nocturne','Nuit']];
   opts.forEach(function(o){
    var bt=document.createElement('button');bt.type='button';bt.textContent=o[1];
-   bt.addEventListener('click',function(){t.value=o[0];t.dispatchEvent(new Event('change'));w.classList.remove('ouvert')});
+   bt.addEventListener('click',function(){
+    t.value=o[0];t.dispatchEvent(new Event('change'));
+    var bb=document.querySelector('#theme-bubble');
+    if(bb){
+     var ph={enchante:'Ha voilà quelqu\u2019un qui a du goût ! Moi aussi je me trouve agréable à regarder !',epure:'On joue à cache cache loutre !',nocturne:'Il va faire tout nooiiir ! On ne voit plus une loutre !'};
+     bb.textContent=ph[o[0]]||'';bb.hidden=false;
+     var r=w.getBoundingClientRect();var bw=Math.min(360,innerWidth-24);
+     bb.style.left=Math.max(12,Math.min(innerWidth-bw-12,r.left))+'px';bb.style.right='auto';
+     bb.style.top='auto';bb.style.bottom=(innerHeight-r.top+12)+'px';
+     clearTimeout(w._ph);w._ph=setTimeout(function(){bb.hidden=true;bb.textContent=''},7000);
+    }
+    w.classList.remove('ouvert');
+   });
    men.appendChild(bt);
   });
   pil.addEventListener('click',function(){w.classList.toggle('ouvert')});
