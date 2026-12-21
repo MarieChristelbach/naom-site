@@ -73,7 +73,7 @@
   if(!cible&&e.children.length===0&&/subir la charge/i.test(e.textContent))cible=e;
  });
  if(cible){cible.textContent='Arrêter avec la charge mentale et l\u2019oppression organisationnelle, une vie plus douce et plus légère.';}
- // 2) le bandeau du test gratuit : doux, statique, avec le cadeau qui s'ouvre en pop-up
+ // 2) le bandeau du test gratuit : doux, statique, cadeau cliquable, pop-up aux flous progressifs
  var main=document.querySelector('#contenu');
  if(main&&!document.getElementById('naom-bandeau')){
   var sondeB=document.querySelector('.nav-panel a');
@@ -84,42 +84,39 @@
   +'#naom-bandeau img{height:30px;vertical-align:-8px;margin-right:8px;transition:transform .2s}'
   +'#naom-bandeau:hover img{transform:rotate(-6deg) scale(1.08)}'
   +'#naom-bandeau b{font-size:16px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#5B7B5A}'
-  +'#naom-cadeau-fond{position:fixed;inset:0;background:rgba(73,59,52,.45);z-index:90;display:flex;align-items:center;justify-content:center;padding:1rem;opacity:0;transition:opacity .25s}'
+  +'#naom-cadeau-fond{position:fixed;inset:0;background:rgba(73,59,52,.45);z-index:90;display:flex;align-items:center;justify-content:center;padding:1rem;opacity:0;transition:opacity .35s ease}'
   +'#naom-cadeau-fond.visible{opacity:1}'
-  +'#naom-cadeau-carte{position:relative;background:#FDF6EC;border:1px solid #F2E1D2;border-radius:18px;padding:30px 34px 26px;max-width:400px;width:100%;text-align:center;box-shadow:0 18px 50px rgba(0,0,0,.25)}'
-  +'#naom-cadeau-carte .offrir{position:absolute;top:10px;right:12px;border:none;background:none;font-size:20px;color:#6B675F;cursor:pointer;line-height:1}'
-  +'#naom-cadeau-carte .ferme,#naom-cadeau-carte .ouvert,#naom-cadeau-carte .loutre{width:220px;height:auto;display:block;margin:0 auto 8px}'
-  +'#naom-cadeau-carte .ouvert,#naom-cadeau-carte .loutre{display:none;transform-origin:50% 85%}'
-  +'#naom-cadeau-carte.ouvert .ferme{display:none}'
-  +'#naom-cadeau-carte.ouvert .ouvert{display:block;animation:naom-pop .5s ease-out}'
-  +'#naom-cadeau-carte.loutre .ouvert{display:none}'
-  +'#naom-cadeau-carte.loutre .loutre{display:block;animation:naom-sortie .7s ease-out}'
-  +'@keyframes naom-pop{0%{transform:scale(.7)}60%{transform:scale(1.08)}100%{transform:scale(1)}}'
-  +'@keyframes naom-sortie{0%{transform:translateY(16px) scale(.82)}55%{transform:translateY(-6px) scale(1.06)}100%{transform:translateY(0) scale(1)}}'
-  +'#naom-cadeau-carte .texte,#naom-cadeau-carte .bouton{opacity:0;transform:translateY(6px);transition:all .35s .15s}'
-  +'#naom-cadeau-carte.loutre .texte,#naom-cadeau-carte.loutre .bouton{opacity:1;transform:none}'
-  +'#naom-cadeau-carte .texte{font-size:17px;color:#4A3B28;line-height:1.55;margin:0 0 18px;font-family:Georgia,serif}'
-  +'#naom-cadeau-carte .bouton{display:inline-block;text-decoration:none;padding:13px 30px;font-weight:700;background:#C24A72;color:#fff;border-radius:10px;box-shadow:0 1px 3px rgba(0,0,0,.12);font-size:16px}';
+  +'#naom-cadeau-carte{position:relative;background:#FDF6EC;border:1px solid #F2E1D2;border-radius:22px;padding:42px 42px 34px;max-width:580px;width:100%;text-align:center;box-shadow:0 18px 50px rgba(0,0,0,.25)}'
+  +'#naom-cadeau-carte .offrir{position:absolute;top:12px;right:14px;border:none;background:none;font-size:20px;color:#6B675F;cursor:pointer;line-height:1}'
+  +'#naom-cadeau-carte .scene{position:relative;height:330px;margin:0 auto 8px}'
+  +'#naom-cadeau-carte .scene img{position:absolute;bottom:0;left:50%;margin-left:-150px;width:300px;height:auto;opacity:0;filter:blur(12px);transition:opacity .6s ease,filter .6s ease}'
+  +'#naom-cadeau-carte.etape1 .ferme,#naom-cadeau-carte.etape2 .ouvert,#naom-cadeau-carte.etape3 .loutre{opacity:1;filter:blur(0)}'
+  +'#naom-cadeau-carte .texte,#naom-cadeau-carte .bouton{opacity:0;filter:blur(8px);transform:translateY(8px);transition:opacity .55s ease,filter .55s ease,transform .55s ease}'
+  +'#naom-cadeau-carte.etape3 .texte,#naom-cadeau-carte.etape3 .bouton{opacity:1;filter:blur(0);transform:none}'
+  +'#naom-cadeau-carte .texte{font-size:18px;color:#4A3B28;line-height:1.55;margin:0 0 20px;font-family:Georgia,serif}'
+  +'#naom-cadeau-carte .bouton{display:inline-block;text-decoration:none;padding:14px 34px;font-weight:700;background:#C24A72;color:#fff;border-radius:10px;box-shadow:0 1px 3px rgba(0,0,0,.12);font-size:17px}';
   var b=document.createElement('div');b.id='naom-bandeau';
   b.innerHTML='<b><img alt="Cadeau NAOM" src="'+prefB+'assets/cadeau.png"/>Teste NAOM gratuitement : 10 \u00E9changes offerts \u00B7 quiz et parcours offerts \u00B7 sans achat</b>';
   main.insertBefore(b,main.firstChild);
   var f=document.createElement('div');f.id='naom-cadeau-fond';f.hidden=true;
-  f.innerHTML='<div id="naom-cadeau-carte"><button class="offrir" aria-label="Fermer">\u2715</button><img class="ferme" alt="Cadeau ferm\u00E9" src="'+prefB+'assets/cadeau.png"/><img class="ouvert" alt="Cadeau qui s\u2019ouvre" src="'+prefB+'assets/cadeau-ouvre.png"/><img class="loutre" alt="NAOM sort du cadeau !" src="'+prefB+'assets/cadeau-naom.png"/><p class="texte">Un cadeau pour toi \uD83E\uDDA6 : <b>10 \u00E9changes offerts</b> pour tester NAOM, ton quiz et un parcours offerts, sans rien acheter.</p><a class="bouton" href="https://naom.app/">J\u2019acc\u00E8de \u00E0 mon quiz maintenant</a></div>';
+  f.innerHTML='<div id="naom-cadeau-carte"><button class="offrir" aria-label="Fermer">\u2715</button><div class="scene"><img class="ferme" alt="Cadeau ferm\u00E9" src="'+prefB+'assets/cadeau.png"/><img class="ouvert" alt="Cadeau qui s\u2019ouvre" src="'+prefB+'assets/cadeau-ouvre.png"/><img class="loutre" alt="NAOM sort du cadeau !" src="'+prefB+'assets/cadeau-naom.png"/></div><p class="texte">Un cadeau pour toi \uD83E\uDDA6 : <b>10 \u00E9changes offerts</b> pour tester NAOM, ton quiz et un parcours offerts, sans rien acheter.</p><a class="bouton" href="https://naom.app/">J\u2019acc\u00E8de \u00E0 mon quiz maintenant</a></div>';
   document.body.appendChild(f);
   document.head.appendChild(st);
   var carte=document.getElementById('naom-cadeau-carte');
   var ouvrir=function(){
    f.hidden=false;requestAnimationFrame(function(){f.classList.add('visible')});
-   carte.classList.remove('ouvert');carte.classList.remove('loutre');
-   setTimeout(function(){carte.classList.add('ouvert')},700);
-   setTimeout(function(){carte.classList.add('loutre')},1600);
+   carte.classList.remove('etape1','etape2','etape3');
+   requestAnimationFrame(function(){carte.classList.add('etape1')});
+   setTimeout(function(){carte.classList.remove('etape1');carte.classList.add('etape2')},1000);
+   setTimeout(function(){carte.classList.remove('etape2');carte.classList.add('etape3')},2100);
   };
-  var fermer=function(){f.classList.remove('visible');setTimeout(function(){f.hidden=true},260)};
+  var fermer=function(){f.classList.remove('visible');setTimeout(function(){f.hidden=true},380)};
   b.addEventListener('click',ouvrir);
   carte.querySelector('.offrir').addEventListener('click',fermer);
   f.addEventListener('click',function(e){if(e.target===f)fermer()});
  }
 })();
+
 // (21-12) Élagage du haut de page : sons/animations retirés, thème en bas à gauche,
 // sous-menu « Et nous ? » aligné à gauche, « Mon espace » un poil plus appuyé.
 (function(){
@@ -137,4 +134,19 @@
   t.parentNode.insertBefore(w,t);w.appendChild(l);w.appendChild(t);
   document.head.appendChild(st);
  }
+})();
+// (21-12) Ceinture de sécurité pour le survol TRAVAIL : si l'image est chargée,
+// on force le drapeau "prête" que la page attend (cas de cache navigateur récalcitrant).
+(function(){
+ var b=document.querySelector('#life-scene .life-domain[data-life-domain="travail"]');
+ var i=b&&b.querySelector('.life-live');
+ if(!b||!i)return;
+ var marquer=function(){
+  if(i.complete&&i.naturalWidth>1){
+   i.dataset.lifeReady='true';
+   try{i.dispatchEvent(new Event('life-image-ready'))}catch(e){}
+  }
+ };
+ if(i.complete)marquer();else i.addEventListener('load',marquer);
+ b.addEventListener('pointerenter',marquer);
 })();
