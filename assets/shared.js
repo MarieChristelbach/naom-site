@@ -45,8 +45,8 @@
   +'.naom-q{align-self:flex-end;background:#FBEEE3;border:1px solid #F2DCC8;border-radius:1rem 1rem .25rem 1rem;padding:.7rem 1rem;margin:0;box-shadow:4px 6px 14px #685a4b11;max-width:88%;color:#4A3B28}'
   +'.naom-a{align-self:flex-start;background:#EEF6EC;border:1px solid #DCEAD9;border-radius:1rem 1rem 1rem .25rem;padding:.7rem 1rem;margin:0;box-shadow:4px 6px 14px #685a4b11;max-width:88%;line-height:1.55;color:#4A3B28}'
   +'.naom-a a{font-weight:700;color:#5B7B5A}'
-  +'.demo-user{background:#FBEEE3!important;border-color:#F2DCC8!important}'
-  +'.demo-naom :is(p,div:where([data-naom-rich])){background:#EEF6EC!important;border-color:#DCEAD9!important}'
+  +'.demo-user{background:#FBEEE3!important;border-color:#F2DCC8!important;color:#4A3B28!important}'
+  +'.demo-naom :is(p,div:where([data-naom-rich])){background:#EEF6EC!important;border-color:#DCEAD9!important;color:#4A3B28!important}'
   +'a.detail-cta[href*="wa.me"]{background:#C24A72!important;color:#fff!important;border-color:#C24A72!important}';
  document.head.appendChild(bulleStyle);
  const stocker=(q,a,l)=>{try{const t=JSON.parse(localStorage.getItem('naom-papote')||'[]');t.push({q:q,a:a,l:l});localStorage.setItem('naom-papote',JSON.stringify(t))}catch(_){}};
@@ -56,8 +56,9 @@
  document.querySelector('#chat-form').addEventListener('submit',async e=>{e.preventDefault();const input=document.querySelector('#chat-input');const question=input.value.trim();if(!question)return;const qp=document.createElement('p');qp.className='naom-q';qp.textContent=question;const attente=document.createElement('p');attente.className='naom-a';attente.textContent='NAOM réfléchit\u2026';result.append(qp,attente);result.scrollTop=result.scrollHeight;let reponse=null,lien=null;try{const r=await fetch('/api/chat',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({question:question})});if(r.ok){const d=await r.json();if(d&&typeof d.reponse==='string'){reponse=d.reponse;lien=d.lien||'/explorer/'}}}catch(_){}
   if(!reponse){const t=answer(question);reponse=t[0];lien=t[1]}
   attente.remove();ajouter(question,reponse,lien);stocker(question,reponse,lien);input.value=''});
- /* === Lien unique vers Marie, dans le panneau du chat === */
- if(panel){const waP=document.createElement('p');const waA=document.createElement('a');waA.href=wa('Bonjour Marie ! J\u2019ai une question au sujet de NAOM \uD83D\uDC22 :');waA.textContent='Envoyer un message à Marie \u2197';waA.target='_blank';waA.rel='noopener';waA.style.fontWeight='700';waP.appendChild(waA);panel.appendChild(waP)}
+ /* === Lien unique vers Marie, dans le panneau du chat ; le champ passe en bas, sous les messages === */
+ if(panel){const formP=document.querySelector('#chat-form');if(formP)panel.appendChild(formP);
+  const waP=document.createElement('p');const waA=document.createElement('a');waA.href=wa('Bonjour Marie ! J\u2019ai une question au sujet de NAOM \uD83D\uDC22 :');waA.textContent='Envoyer un message à Marie \u2197';waA.target='_blank';waA.rel='noopener';waA.style.fontWeight='700';waP.appendChild(waA);panel.appendChild(waP)}
  /* === La phrase anxiogène de sécurité (page assistance) : retirée === */
  document.querySelectorAll('p,li').forEach(function(e){if(/suspectes un problème de sécurité/.test(e.textContent)){var d=e.closest('details');(d||e).remove()}});
  /* === Dans le panneau : ne garder que la discussion, le champ et le lien vers Marie === */
