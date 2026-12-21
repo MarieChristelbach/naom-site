@@ -86,15 +86,15 @@
   +'#naom-bandeau b{font-size:16px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#5B7B5A}'
   +'#naom-cadeau-fond{position:fixed;inset:0;background:rgba(73,59,52,.45);z-index:90;display:flex;align-items:center;justify-content:center;padding:1rem;opacity:0;transition:opacity .35s ease}'
   +'#naom-cadeau-fond.visible{opacity:1}'
-  +'#naom-cadeau-carte{position:relative;background:#FDF6EC;border:1px solid #F2E1D2;border-radius:22px;padding:42px 42px 34px;max-width:580px;width:100%;text-align:center;box-shadow:0 18px 50px rgba(0,0,0,.25)}'
+  +'#naom-cadeau-carte{position:relative;background:#FDF6EC;border:1px solid #F2E1D2;border-radius:22px;padding:42px 42px 34px;max-width:680px;width:100%;text-align:center;box-shadow:0 18px 50px rgba(0,0,0,.25)}'
   +'#naom-cadeau-carte .offrir{position:absolute;top:12px;right:14px;border:none;background:none;font-size:20px;color:#6B675F;cursor:pointer;line-height:1}'
-  +'#naom-cadeau-carte .scene{position:relative;height:330px;margin:0 auto 8px}'
-  +'#naom-cadeau-carte .scene img{position:absolute;bottom:0;left:50%;margin-left:-150px;width:300px;height:auto;opacity:0;filter:blur(12px);transition:opacity .6s ease,filter .6s ease}'
+  +'#naom-cadeau-carte .scene{position:relative;height:420px;margin:0 auto 10px}'
+  +'#naom-cadeau-carte .scene img{position:absolute;bottom:0;left:50%;margin-left:-190px;width:380px;height:auto;opacity:0;filter:blur(12px);transition:opacity .6s ease,filter .6s ease}'
   +'#naom-cadeau-carte.etape1 .ferme,#naom-cadeau-carte.etape2 .ouvert,#naom-cadeau-carte.etape3 .loutre{opacity:1;filter:blur(0)}'
   +'#naom-cadeau-carte .texte,#naom-cadeau-carte .bouton{opacity:0;filter:blur(8px);transform:translateY(8px);transition:opacity .55s ease,filter .55s ease,transform .55s ease}'
   +'#naom-cadeau-carte.etape3 .texte,#naom-cadeau-carte.etape3 .bouton{opacity:1;filter:blur(0);transform:none}'
-  +'#naom-cadeau-carte .texte{font-size:18px;color:#4A3B28;line-height:1.55;margin:0 0 20px;font-family:Georgia,serif}'
-  +'#naom-cadeau-carte .bouton{display:inline-block;text-decoration:none;padding:14px 34px;font-weight:700;background:#C24A72;color:#fff;border-radius:10px;box-shadow:0 1px 3px rgba(0,0,0,.12);font-size:17px}';
+  +'#naom-cadeau-carte .texte{font-size:19px;color:#4A3B28;line-height:1.6;margin:0 0 20px;font-family:Georgia,serif}'
+  +'#naom-cadeau-carte .bouton{display:inline-block;text-decoration:none;padding:15px 38px;font-weight:700;background:#C24A72;color:#fff;border-radius:10px;box-shadow:0 1px 3px rgba(0,0,0,.12);font-size:17px}';
   var b=document.createElement('div');b.id='naom-bandeau';
   b.innerHTML='<b><img alt="Cadeau NAOM" src="'+prefB+'assets/cadeau.png"/>Teste NAOM gratuitement : 10 \u00E9changes offerts \u00B7 quiz et parcours offerts \u00B7 sans achat</b>';
   main.insertBefore(b,main.firstChild);
@@ -117,21 +117,38 @@
  }
 })();
 
-// (21-12) Élagage du haut de page : sons/animations retirés, thème en bas à gauche,
+// (21-12) Élagage du haut de page : sons/animations retirés, pilule « Thème » en bas à gauche,
 // sous-menu « Et nous ? » aligné à gauche, « Mon espace » un poil plus appuyé.
 (function(){
  var st=document.createElement('style');
  st.textContent='#sound,#motion{display:none!important}'
-  +'#naom-theme{position:fixed!important;left:14px!important;bottom:14px!important;top:auto!important;right:auto!important;z-index:80;display:flex;align-items:center;gap:7px;background:#fff;border:1px solid #9bb9ae;border-radius:100px;padding:5px 13px;box-shadow:0 2px 8px rgba(0,0,0,.14);margin:0!important;order:initial!important}'
-  +'#naom-theme span{font-size:.72rem;color:#5d7872;font-weight:700;letter-spacing:.04em}'
-  +'#naom-theme select{border:none;background:transparent;font-size:.78rem;color:#3f5c52;font-weight:600;cursor:pointer}'
+  +'#theme{position:absolute!important;width:1px;height:1px;opacity:0;pointer-events:none}'
+  +'#naom-theme{position:fixed;left:14px;bottom:14px;z-index:80;font-family:inherit}'
+  +'#naom-theme .pilule{display:inline-flex;align-items:center;gap:6px;background:#fff;border:1px solid #9bb9ae;border-radius:100px;padding:7px 15px;box-shadow:0 2px 8px rgba(0,0,0,.14);cursor:pointer;font-size:.8rem;font-weight:700;color:#3f5c52}'
+  +'#naom-theme .pilule::after{content:"\\25BE";font-size:.6rem;color:#5d7872}'
+  +'#naom-theme .menu{display:none;position:absolute;bottom:calc(100% + 8px);left:0;background:#fff;border:1px solid #9bb9ae;border-radius:12px;padding:6px;box-shadow:0 8px 24px rgba(0,0,0,.16);min-width:120px}'
+  +'#naom-theme.ouvert .menu{display:block}'
+  +'#naom-theme .menu button{display:block;width:100%;text-align:left;border:none;background:none;padding:8px 12px;border-radius:8px;font-size:.8rem;color:#3f5c52;cursor:pointer;font-weight:600}'
+  +'#naom-theme .menu button:hover,#naom-theme .menu button:focus-visible{background:#EAF2E6}'
   +'.nav-family:last-child .nav-panel{left:0;right:auto}'
   +'.nav-actions .login{background:#cfe3cc;color:#3f5c52;border-color:#7a9b8d;font-weight:600}';
  var t=document.querySelector('#theme');
  if(t){
   var w=document.createElement('div');w.id='naom-theme';
-  var l=document.createElement('span');l.textContent='Th\u00E8me';
-  t.parentNode.insertBefore(w,t);w.appendChild(l);w.appendChild(t);
+  var pil=document.createElement('button');pil.className='pilule';pil.type='button';pil.textContent='Th\u00E8me';
+  var men=document.createElement('div');men.className='menu';
+  var opts=[['enchante','Cute'],['epure','N\u00E9nuphar'],['nocturne','Nuit']];
+  opts.forEach(function(o){
+   var bt=document.createElement('button');bt.type='button';bt.textContent=o[1];
+   bt.addEventListener('click',function(){t.value=o[0];t.dispatchEvent(new Event('change'));w.classList.remove('ouvert')});
+   men.appendChild(bt);
+  });
+  pil.addEventListener('click',function(){w.classList.toggle('ouvert')});
+  document.addEventListener('click',function(e){if(!w.contains(e.target))w.classList.remove('ouvert')});
+  w.appendChild(pil);w.appendChild(men);
+  document.body.appendChild(w);
+  t.parentNode&&t.parentNode.removeChild(t);
+  document.body.appendChild(t);
   document.head.appendChild(st);
  }
 })();
