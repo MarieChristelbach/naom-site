@@ -48,6 +48,7 @@
 // (20-12) Le bouton cadeau dans la navigation de toutes les pages :
 // « J'offre une loutre ! » à côté de « Adopte une loutre ! », en rose complémentaire.
 (function(){
+ if(location.pathname.indexOf('/abonnements/')<0)return;
  document.querySelectorAll('.nav-actions').forEach(function(actions){
   var adopt=actions.querySelector('.nav-adopt');
   if(!adopt||actions.querySelector('.nav-offre'))return;
@@ -72,15 +73,32 @@
   if(!cible&&e.children.length===0&&/subir la charge/i.test(e.textContent))cible=e;
  });
  if(cible){cible.textContent='Arrêter avec la charge mentale et l\u2019oppression organisationnelle, une vie plus douce et plus légère.';}
- // 2) le bandeau tournant doucement : le test gratuit, hyper visible
+ // 2) le bandeau du test gratuit : doux et STATIQUE (aucune stimulation visuelle en mouvement)
  var main=document.querySelector('#contenu');
  if(main&&!document.getElementById('naom-bandeau')){
   var st=document.createElement('style');
-  st.textContent='@keyframes naom-defile{from{transform:translateX(0)}to{transform:translateX(-50%)}}#naom-bandeau{overflow:hidden;background:#EAF2E6;border-bottom:1px solid #CDE3CB;padding:14px 0;white-space:nowrap}#naom-bandeau .piste{display:inline-block;animation:naom-defile 38s linear infinite}#naom-bandeau:hover .piste{animation-play-state:paused}.reduce-motion #naom-bandeau .piste{animation:none}#naom-bandeau b{font-size:17px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#5B7B5A}';
+  st.textContent='#naom-bandeau{background:#EAF2E6;border-bottom:1px solid #CDE3CB;padding:14px 1rem;text-align:center}#naom-bandeau b{font-size:17px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#5B7B5A}';
   var b=document.createElement('div');b.id='naom-bandeau';
-  var msg='\uD83C\uDF81 Teste NAOM gratuitement : 10 \u00E9changes offerts \u00B7 quiz et parcours offerts \u00B7 sans achat \uD83C\uDF3F ';
-  b.innerHTML='<div class="piste"><b>'+(msg+msg+msg)+(msg+msg+msg)+'</b></div>';
+  b.innerHTML='<b>\uD83C\uDF81 Teste NAOM gratuitement : 10 \u00E9changes offerts \u00B7 quiz et parcours offerts \u00B7 sans achat</b>';
   main.insertBefore(b,main.firstChild);
+  document.head.appendChild(st);
+ }
+})();
+// (21-12) Élagage du haut de page : sons/animations retirés, thème en bas à gauche,
+// sous-menu « Et nous ? » aligné à gauche, « Mon espace » un poil plus appuyé.
+(function(){
+ var st=document.createElement('style');
+ st.textContent='#sound,#motion{display:none!important}'
+  +'#naom-theme{position:fixed;left:14px;bottom:14px;z-index:80;display:flex;align-items:center;gap:7px;background:#fff;border:1px solid #9bb9ae;border-radius:100px;padding:5px 13px;box-shadow:0 2px 8px rgba(0,0,0,.14)}'
+  +'#naom-theme span{font-size:.72rem;color:#5d7872;font-weight:700;letter-spacing:.04em}'
+  +'#naom-theme select{border:none;background:transparent;font-size:.78rem;color:#3f5c52;font-weight:600;cursor:pointer}'
+  +'.nav-family:last-child .nav-panel{left:0;right:auto}'
+  +'.nav-actions .login{background:#cfe3cc;color:#3f5c52;border-color:#7a9b8d;font-weight:600}';
+ var t=document.querySelector('#theme');
+ if(t){
+  var w=document.createElement('div');w.id='naom-theme';
+  var l=document.createElement('span');l.textContent='Th\u00E8me';
+  t.parentNode.insertBefore(w,t);w.appendChild(l);w.appendChild(t);
   document.head.appendChild(st);
  }
 })();
