@@ -24,16 +24,28 @@ export default async function handler(req, res) {
   }
   if (!consentement) { res.status(400).json({ erreur: 'consentement' }); return; }
   if (ref && !/^[a-z0-9_-]{1,32}$/.test(ref)) ref = '';
+  // (22-12) Les préférences de « Gardons le fil » : articles, rendez-vous du
+  // mois, nouveautés. Elles partent comme attribut PREFERENCES du contact
+  // (à créer dans Brevo : Contacts > Attributs > PREFERENCES, texte).
+  let prefs = [];
+  try {
+    prefs = (req.body && Array.isArray(req.body.prefs) ? req.body.prefs : [])
+      .filter((p) => ['articles', 'monthly', 'news'].includes(p));
+  } catch { prefs = []; }
 
   const cle = process.env.BREVO_API_KEY || '';
   const liste = parseInt(process.env.BREVO_LISTE_LETTRE || '', 10);
   if (!cle || !liste) { res.status(503).json({ erreur: 'configuration' }); return; }
 
   const base = { email, updateEnabled: true, listIds: [liste] };
-  // Le ref part comme attribut « REF » du contact (créé dans Brevo : Contacts >
-  // Attributs). S'il n'existe pas encore, on retente sans : l'inscription
-  // ne doit jamais échouer pour ça.
-  const corps = ref ? { ...base, attributes: { REF: ref, DATE_REF: new Date().toISOString().slice(0, 10) } } : base;
+  // Le ref et les préférences partent comme attributs du contact (créés dans
+  // Brevo : Contacts > Attributs). S'ils n'existent pas encore, on retente
+  // sans : l'inscription ne doit jamais échouer pour ça.
+  let attributs = {};
+  if (ref) attributs.REF = ref;
+  if (ref) attributs.DATE_REF = new Date().toISOString().slice(0, 10);
+  if (prefs.length) attributs.PREFERENCES = prefs.join(';');
+  const corps = Object.keys(attributs).length ? { ...base, attributes: attributs } : base;
   try {
     let r = await fetch('https://api.brevo.com/v3/contacts', {
       method: 'POST',
