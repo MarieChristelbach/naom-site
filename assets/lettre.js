@@ -26,10 +26,11 @@
     '.lettre-bloc form{margin:8px 0 0;display:flex;flex-direction:column;gap:8px}',
     '.lettre-bloc input[type=email]{width:100%;box-sizing:border-box}',
     '.lettre-bloc .lettre-consent{display:flex;gap:8px;align-items:flex-start;font-size:12.5px;line-height:1.45;margin:0}',
+    '.lettre-bloc .lettre-consent input[type=checkbox]{flex:none;width:15px;height:15px;margin:2px 0 0}',
     '.lettre-bloc button{align-self:flex-start}',
     '.lettre-bloc .lettre-resultat{font-size:13px;margin:0}',
-    '.lettre-bloc .lettre-resultat.ok{color:#2d6a4f}',
-    '.lettre-bloc .lettre-resultat.ko{color:#9c3d3d}',
+    '.lettre-bloc .lettre-resultat.ok{color:#b7e4c7}',
+    '.lettre-bloc .lettre-resultat.ko{color:#ffd9a8}',
     '.lettre-bloc .lettre-resultat:empty{display:none}'
   ].join('');
   document.head.appendChild(css);
