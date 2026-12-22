@@ -91,3 +91,75 @@
     }
   });
 })();
+/* ——— 4. Les formulaires déjà posés dans les pages (marqués data-lettre),
+   comme la section « Gardons le fil » de l'accueil : même logique douce,
+   avec les préférences si le formulaire en propose (name="pref"). ——— */
+(function () {
+  var formes = document.querySelectorAll('form[data-lettre]');
+  if (!formes.length) return;
+  var css = document.createElement('style');
+  css.textContent = [
+    '.lettre-form{margin:16px 0 8px;display:flex;flex-direction:column;gap:8px;max-width:420px}',
+    '.lettre-form .lettre-consent{display:flex;gap:8px;align-items:flex-start;font-size:13px;line-height:1.45;margin:0}',
+    '.lettre-form .lettre-consent input[type=checkbox]{flex:none;width:15px;height:15px;margin:2px 0 0}',
+    '.lettre-form .lettre-resultat{font-size:13.5px;margin:0}',
+    '.lettre-form .lettre-resultat.ok{color:#2d6a4f}',
+    '.lettre-form .lettre-resultat.ko{color:#9c3d3d}',
+    '.lettre-form .lettre-resultat:empty{display:none}'
+  ].join('');
+  document.head.appendChild(css);
+  var ref = '';
+  try {
+    var memoire = null;
+    try { memoire = JSON.parse(localStorage.getItem('naom-ref') || 'null'); } catch (e) { memoire = null; }
+    if (memoire && memoire.ref && /^[a-z0-9_-]{1,32}$/.test(memoire.ref)) {
+      var age = (Date.now() - new Date(memoire.date).getTime()) / 86400000;
+      if (age <= 90) ref = memoire.ref;
+    }
+  } catch (e) { ref = ''; }
+  formes.forEach(function (form) {
+    var resultat = form.querySelector('.lettre-resultat');
+    if (!resultat) return;
+    form.addEventListener('submit', async function (e) {
+      e.preventDefault();
+      var email = (form.querySelector('input[type=email]') || {}).value || '';
+      email = email.trim();
+      var consentement = form.querySelector('input[type=checkbox][required]');
+      var prefs = [];
+      form.querySelectorAll('input[name=pref]:checked').forEach(function (c) {
+        if (['articles', 'monthly', 'news'].indexOf(c.value) >= 0) prefs.push(c.value);
+      });
+      resultat.className = 'lettre-resultat';
+      resultat.textContent = '';
+      if (!email || email.indexOf('@') < 0) {
+        resultat.className = 'lettre-resultat ko';
+        resultat.textContent = 'Une petite adresse e-mail, et c\u2019est parti \ud83e\udda6';
+        return;
+      }
+      if (consentement && !consentement.checked) {
+        resultat.className = 'lettre-resultat ko';
+        resultat.textContent = 'Il faut cocher la petite case : c\u2019est elle qui dit \u00ab oui, j\u2019accepte \u00bb.';
+        return;
+      }
+      resultat.textContent = 'Un petit instant\u2026';
+      try {
+        var r = await fetch('/api/lettre', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ email: email, consentement: true, ref: ref, prefs: prefs })
+        });
+        if (r.ok) {
+          form.style.display = 'none';
+          resultat.className = 'lettre-resultat ok';
+          resultat.textContent = 'Merci ! Tu es bien inscrit\u00b7e \u00e0 la lettre de NAOM. \u00c0 tr\u00e8s vite \ud83e\udda6';
+        } else {
+          resultat.className = 'lettre-resultat ko';
+          resultat.textContent = 'Oups, l\u2019inscription n\u2019est pas pass\u00e9e. R\u00e9essaie dans un instant, ou \u00e9cris \u00e0 contact@naom.app.';
+        }
+      } catch (e) {
+        resultat.className = 'lettre-resultat ko';
+        resultat.textContent = 'Oups, l\u2019inscription n\u2019est pas pass\u00e9e. R\u00e9essaie dans un instant, ou \u00e9cris \u00e0 contact@naom.app.';
+      }
+    });
+  });
+})();
