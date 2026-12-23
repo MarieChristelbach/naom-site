@@ -20,9 +20,9 @@
       "id": "place-pour-moi",
       "title": "Quelle place reste-t-il pour moi ?",
       "kind": "Test",
-      "state": "À essayer en prévisualisation",
+      "state": "À essayer — gratuit",
       "access": "Gratuit",
-      "desc": "Quelques questions pour repérer ce que tu aimerais retrouver dans tes journées.",
+      "desc": "Une question à la fois, et une restitution écrite par NAOM : le portrait de ta vie d’aujourd’hui.",
       "themes": [
         "Connaissance de soi",
         "Besoins personnels",
@@ -36,11 +36,11 @@
     },
     {
       "id": "retrouver-la-joie",
-      "title": "Choisir la vie",
+      "title": "Retrouver mon essentiel",
       "kind": "Parcours",
-      "state": "En préparation",
-      "access": "Premier parcours offert après le premier test · tarif habituel 15 € par foyer",
-      "desc": "Faire de la place à tes aspirations, une petite expérience à la fois.",
+      "state": "Ouverture janvier 2027",
+      "access": "Premier parcours offert après ton premier bilan · 15 € par foyer ensuite",
+      "desc": "Le parcours des résolutions 2027 : retrouver ce qui te donne de la joie, et lui faire une vraie place dans tes journées.",
       "themes": [
         "Joie de vivre",
         "Liberté de choisir",
@@ -56,9 +56,9 @@
       "id": "mes-sources-de-joie",
       "title": "Retrouver ce qui me donne de la joie",
       "kind": "Protocole",
-      "state": "En préparation",
+      "state": "Ouverture janvier 2027",
       "access": "Prévu dans le parcours signature",
-      "desc": "Un accompagnement conversationnel pour explorer ce qui te fait vibrer.",
+      "desc": "Nommer, tester et semer une vraie source de joie dans ta semaine.",
       "themes": [
         "Connaissance de soi",
         "Joie de vivre",
@@ -211,8 +211,8 @@
   "programme": [
     [
       "Janvier",
-      "Choisir la vie",
-      "Retrouver de la place pour ce qui te donne de la joie."
+      "Retrouver mon essentiel",
+      "Le mois des résolutions : retrouver de la place pour ce qui te donne de la joie."
     ],
     [
       "Février",
