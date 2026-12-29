@@ -1,0 +1,84 @@
+LA LETTRE DE NAOM — 22-12, très tard : CE DOSSIER (19-12) EST LA VERSION
+DE RÉFÉRENCE DU SITE : ta version du magnifique top (bandeau du test
+gratuit + bouton cadeau + pop-up aux flous progressifs + sélecteur de
+thèmes retravaillé) PLUS tout le chantier lettre d'aujourd'hui. C'est
+celui-ci qu'on déploie.
+
+NOUVEAU CHANTIER (22-12, nuit) — « LES RESSOURCES QUI DONNENT ENVIE » :
+- Menu « Ressources » allégé sur les 48 pages : plus de liens-filtres
+  (tests, protocoles, parcours menaient tous à la même page). Restent :
+  La bibliothèque, Les formations, Au fil de 2027, Les carnets.
+- Bibliothèque : cartes des formats étoffées (ce que chaque format
+  apporte et promet) ; les articles ont leur propre bloc « Les carnets
+  de NAOM, à part » et ne volent plus la place des formations ;
+  « programmation proposée » → « Programmation ».
+- Janvier 2027 : le rendez-vous s'appelle « À la rencontre de ma vie »
+  (le test gratuit « Quelle place reste-t-il pour moi ? » + le parcours
+  offert) ; le parcours signature s'appelle « Retrouver mon essentiel »
+  (résolutions 2027) ; protocole « Retrouver ce qui me donne de la joie »
+  reformulé. Pages ressource + catalogue JSON + page programmation
+  mis en accord.
+- La double validation (email de confirmation) s'active dans Brevo :
+  Contacts > Listes > « La Lettre de NAOM » > activer le double opt-in.
+
+TOUT CE QUI EST « MORT » EST MAINTENANT RACCORDÉ À BREVO. Et le magnifique top de la
+page (bandeau du test gratuit + bouton cadeau + pop-up aux flous
+progressifs + sélecteur de thèmes retravaillé) est RESTAURÉ : il vivait
+dans le shared.js de la version du 19-12, il a été fusionné avec le
+chargement de la lettre.
+
+CE QUI A CHANGÉ CE SOIR
+1. Page CARNETS (« Gardons le fil ») — le formulaire de démonstration est
+   devenu RÉEL : le bouton dit « Je m'inscris », une case de consentement
+   a été ajoutée, et l'inscription part vraiment vers api/lettre.js → Brevo.
+   Les préférences cochées (articles / rendez-vous du mois / nouveautés)
+   voyagent avec l'inscription, comme attribut PREFERENCES du contact.
+2. Page D'ACCUEIL — la section « Gardons le fil » ne dit plus « pas encore
+   activé » : elle propose un vrai formulaire d'inscription (marqué
+   data-lettre), avec un lien vers les carnets pour choisir ses préférences.
+   Les deux cartes « Bientôt disponible » sont devenues « Dès aujourd'hui ».
+3. assets/blog.js — le gestionnaire du formulaire des carnets envoie à
+   /api/lettre au lieu de « prévisualiser ».
+4. assets/lettre.js — en plus du formulaire du pied de page, il câble
+   maintenant tout formulaire marqué data-lettre dans une page (accueil,
+   et toute future page qui en posera un).
+5. api/lettre.js — accepte les préférences (prefs: articles, monthly, news),
+   les valide, et les envoie à Brevo comme attribut PREFERENCES
+   («articles;monthly;news»). Comme pour REF : si l'attribut n'existe pas
+   encore chez Brevo, l'inscription réussit quand même, sans les prefs.
+
+À FAIRE DE TON CÔTÉ
+1. Dans Brevo : Contacts > Attributs > créer « PREFERENCES » (type texte),
+   si tu veux garder la trace des choix de chacun.
+2. Déposer les fichiers modifiés et redéployer le site :
+   - assets/shared.js  (LE FICHIER IMPORTANT : ta version du 19-12 — bandeau
+     test, cadeau, pop-up, thèmes — PLUS le chargeur de la lettre fusionné
+     à la fin. Sans lui, le top de la page reste « régressé ».)
+   - index.html
+   - carnets/index.html
+   - assets/blog.js
+   - assets/blog.css
+   - assets/lettre.js
+   - api/lettre.js
+
+NOTE — LE shared.js À LA RACINE DU SITE
+La racine contient un vieux shared.js (16 Ko, version d'avant le 19-12).
+AUCUNE page ne le charge (elles utilisent toutes assets/shared.js) : c'est
+un vestige sans effet. La copie propre n'a pas pu être écrite par-dessus
+(marque Windows) ; à supprimer un jour pour éviter la confusion, mais
+aucune urgence : il ne peut rien casser.
+3. Test complet : accueil → inscription ; carnets → inscription avec
+   préférences ; vérifier dans Brevo (liste 3) les attributs REF et
+   PREFERENCES sur ton contact de test.
+
+NOTE — LES FICHIERS DU DÉPÔT
+Les fichiers téléchargés en zip portent une marque Windows (« flux de
+données ») qui empêche les outils de les modifier en place. Chaque fichier
+modifié ce soir a été recréé proprement ; si un futur chantier bloque avec
+l'erreur « named file streams cannot be preserved », recréer le fichier
+(copier, supprimer l'original, renommer la copie) avant de l'éditer.
+
+LA SUITE DU CHANTIER
+- Le ref jusqu'au paiement Stripe (webhook + table commissions).
+- Le flux RSS des articles + campagne RSS Brevo (email auto par article).
+- Plausible pour les statistiques du site.
