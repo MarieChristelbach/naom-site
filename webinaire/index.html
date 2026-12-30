@@ -34,7 +34,7 @@
   --radius: 16px;
   --maxw: 1120px;
   --gutter: clamp(20px, 5vw, 40px);
-  --section-y: clamp(64px, 10vh, 112px);
+  --section-y: clamp(84px, 12vh, 132px);
   --ease: cubic-bezier(0.16, 1, 0.3, 1);
 }
 
@@ -74,11 +74,11 @@ h1 em, h2 em, .hl { font-style: italic; color: var(--accent-2); }
 p { margin: 0; }
 
 
-.btn { display: inline-flex; align-items: center; gap: 10px; font-family: var(--sans); font-weight: 700; font-size: 16px;
-  padding: 17px 34px; border-radius: 999px; border: 1px solid transparent; cursor: pointer; white-space: nowrap;
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 48px; font-family: var(--sans); font-weight: 700; font-size: .88rem;
+  padding: .8rem 1.45rem; border-radius: 100px; border: 1px solid #60775f; cursor: pointer; white-space: nowrap;
   transition: transform 0.25s var(--ease), box-shadow 0.25s var(--ease), background 0.25s var(--ease); }
 .btn .ar { transition: transform 0.25s var(--ease); }
-.btn-primary { position: relative; overflow: hidden; background: #66816d;
+.btn-primary { position: relative; overflow: hidden; background: #60775f;
   color: #fdfcf6; box-shadow: 0 10px 26px -12px rgba(102, 129, 109, .55); }
 .btn-primary::after { content: ""; position: absolute; inset: 0; transform: translateX(-120%);
   background: linear-gradient(120deg, transparent, rgba(255,255,255,0.28), transparent); transition: transform 0.6s var(--ease); }
@@ -88,7 +88,7 @@ p { margin: 0; }
 .btn-primary:active { transform: translateY(0) scale(0.98); }
 .btn-ghost { background: transparent; color: var(--text); border-color: var(--line); }
 .btn-ghost:hover { border-color: var(--accent); }
-.btn-lg { font-size: 17px; padding: 19px 40px; }
+.btn-lg { font-size: .95rem; padding: 1rem 1.8rem; }
 
 
 .brand { display: inline-flex; align-items: center; gap: 12px; }
@@ -250,7 +250,7 @@ table, pre { display: block; max-width: 100%; overflow-x: auto; }
 .ecran-1 h1{font-size:clamp(30px,5vw,58px);line-height:1.08;margin:0 auto;max-width:22ch}
 .ecran-1.avec-photo h1,.ecran-1.avec-photo .eyebrow{color:#fff}
 .ecran-1.avec-photo .eyebrow{background:rgba(255,255,255,.14);padding:7px 14px;border-radius:999px;letter-spacing:.16em}
-.amplificateurs{list-style:none;padding:0;margin:24px auto 0;display:flex;flex-direction:column;gap:10px;max-width:560px;text-align:left}
+.amplificateurs{list-style:none;padding:0;margin:30px auto 0;display:flex;flex-direction:column;gap:10px;max-width:560px;text-align:left}
 .amplificateurs li{display:flex;gap:12px;align-items:center;padding:11px 16px;border-radius:12px;font-weight:600;font-size:16px;line-height:1.35;
   background:color-mix(in srgb,var(--accent-deep) 22%,transparent);border:1px solid color-mix(in srgb,var(--accent-deep) 45%,transparent)}
 .ecran-1:not(.avec-photo) .amplificateurs li{background:#e6efe4;color:var(--text);border:1px solid #dde8d8;box-shadow:0 6px 18px rgba(152,118,88,.10);font-size:17px}
