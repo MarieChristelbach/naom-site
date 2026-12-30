@@ -1,0 +1,72 @@
+/* Lot 2 : décorations indépendantes des illustrations fonctionnelles */
+.lot2-cute,.lot2-nature{display:none!important;opacity:1!important;filter:none!important;position:static!important;object-fit:contain!important;animation:none!important}
+body[data-theme=enchante] .lot2-cute,body[data-theme=epure] .lot2-nature{display:block!important}
+body[data-theme=nocturne] :is(.lot2-head-deco,.lot2-detail-deco){display:none!important}
+.public-page .lot2-page-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,760px) minmax(0,1fr);align-items:center;gap:.7rem;padding:3rem clamp(1rem,5vw,5rem);min-height:0}
+.public-page .lot2-page-head>:not(.lot2-head-deco){grid-column:2;grid-row:auto;margin-inline:auto;max-width:100%;position:relative}
+.public-page .lot2-page-head .lot2-head-deco{grid-column:3;grid-row:1 / span 5;align-self:center;justify-self:center;width:min(100%,190px);position:static}
+.lot2-head-deco img{width:100%;max-height:175px}.lot2-detail-deco{float:right;width:115px;margin:0 0 1rem 1rem}.lot2-detail-deco img{width:100%;max-height:115px}
+body[data-theme=nocturne] .public-page .lot2-page-head{grid-template-columns:1fr}body[data-theme=nocturne] .public-page .lot2-page-head>:not(.lot2-head-deco){grid-column:1}
+.public-page .catalogue-grid .discovery-card{height:auto;min-height:0}.public-page .catalogue-grid .discovery-front{min-height:0;display:flex;flex-direction:column;height:100%;gap:.6rem}.public-page .catalogue-grid .detail-link{margin-top:auto;align-self:flex-start}.public-page .catalogue-grid .card-illustration img{object-fit:contain!important}.public-page .catalogue-grid .discovery-card[hidden]{display:none!important}
+.profile-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,255px),1fr));gap:1.2rem}.profile-card{padding:1.4rem;border:1px solid #d9ae8850;border-radius:16px;background:var(--card,var(--bg));display:flex;flex-direction:column;align-items:flex-start;gap:.7rem}.profile-card h2{font-size:1.4rem;margin:0;letter-spacing:0;text-transform:none}.profile-card :is(p,div:where([data-naom-rich])){margin:0 0 .6rem}.profile-card .button{margin-top:auto}.profile-example{display:flex;align-items:center;gap:2rem;margin-bottom:2rem}.profile-example>div{flex:1}.profile-example img{width:150px}.profile-example blockquote{margin:1rem 0;font-family:Kalam,Livvic,sans-serif;font-size:1.35rem;color:inherit}
+.subscription-layout{display:grid;grid-template-columns:1.5fr 1fr;gap:2rem;align-items:start}.profile-counters{display:grid;gap:.8rem;margin:1.5rem 0}.profile-counter{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1rem;border:1px solid #d9ae8870;border-radius:14px;background:var(--bg)}.profile-counter :is(p,div:where([data-naom-rich])){margin:.25rem 0 0;font-size:1rem}.counter-controls{display:flex;align-items:center;gap:.6rem;flex-shrink:0}.counter-controls button{width:42px;height:42px;padding:0;font-size:1.3rem}.counter-controls output{min-width:2ch;text-align:center;font-weight:650}.subscription-choice{border:1px solid #d9ae8870;border-radius:14px;padding:1rem}.subscription-choice label{display:block;margin:.6rem 0}.subscription-summary{padding:1.5rem;background:var(--bg);border:1px solid #d9ae8870;border-radius:16px;box-shadow:3px 4px 14px #4a3a2510}.subscription-summary button:disabled{opacity:.7;cursor:not-allowed}.subscription-resources{margin-top:3rem;padding-top:2rem;border-top:1px solid #d9ae8870}.subscription-resources h2{font-size:1.65rem}
+@media(max-width:750px){.public-page .lot2-page-head{grid-template-columns:1fr;gap:.8rem;padding:2rem 1rem}.public-page .lot2-page-head>:not(.lot2-head-deco){grid-column:1}.public-page .lot2-page-head .lot2-head-deco{grid-column:1;grid-row:auto;width:105px;order:-1}.lot2-head-deco img{max-height:100px}.subscription-layout{grid-template-columns:1fr}.profile-example{flex-direction:column;align-items:flex-start}.profile-example img{width:100px}}
+/* Édition locale : ne modifie pas les styles du site hors du mode édition. */
+.naom-editor-launch{position:fixed;left:12px;bottom:12px;z-index:1100;padding:.6rem .9rem;background:#315f58;color:white;border:0;border-radius:8px;font:600 14px Livvic,sans-serif;cursor:pointer}.naom-editor-bar{position:sticky;top:0;z-index:1200;background:#315f58;color:white;padding:10px 14px;display:flex;align-items:center;flex-wrap:wrap;gap:8px;font:14px Livvic,sans-serif}.naom-editor-bar button,.naom-editor-bar label{background:#fff6f0;color:#315f58;border:0;border-radius:6px;padding:7px 10px;cursor:pointer;font:600 13px Livvic,sans-serif}.naom-editor-bar input{display:none}.naom-editor-bar [role=status]{flex:1;min-width:140px}.naom-editor-active [data-edit-key][contenteditable=true]{outline:1px dashed #6a928a;outline-offset:3px;cursor:text;min-width:1ch}.naom-editor-active [data-edit-key][contenteditable=true]:focus{outline:2px solid #a76b3e;background:#d9ae8815}.edit-rose{color:#b94f63}.edit-river{color:#467e76}.edit-hand{font-family:Kalam,Livvic,sans-serif}.edit-strong{font-weight:700}
+.naom-editor-bar[hidden],.naom-editor-launch[hidden],#annual-benefit[hidden]{display:none!important}
+.counter-controls button{border:1px solid #6a928a50;background:#e2ebe5;color:#365b54;border-radius:9px;box-shadow:2px 3px 6px #46584c15;font-family:Livvic,sans-serif;font-weight:600;cursor:pointer}.counter-controls button:disabled{opacity:.42;cursor:default}.subscription-choice label{display:flex;align-items:center;gap:.65rem;cursor:pointer}.subscription-choice input[type=radio]{appearance:auto;width:1.15rem;height:1.15rem;min-width:1.15rem;padding:0;margin:0;accent-color:#527f76}.subscription-choice legend{padding:0 .4rem}.profile-card,.subscription-summary,.profile-counter{background:#fffaf6}body[data-theme=nocturne] :is(.profile-card,.subscription-summary,.profile-counter){background:#28383a;border-color:#6a928a88;color:#f7efe7}body[data-theme=nocturne] .counter-controls button{background:#3d5a55;color:#fff6f0}
+
+/* Barre toujours accessible, sans modifier la mise en page publique. */
+.naom-editor-bar{position:fixed;top:auto;bottom:0;left:0;right:0;max-height:38vh;overflow:auto;box-shadow:0 -4px 18px #0002;z-index:2500}.naom-editor-active{padding-bottom:160px}.naom-editor-bar [role=status]{flex-basis:100%;font-weight:600}.naom-editor-bar button:focus-visible,.naom-editor-bar label:focus-within{outline:2px solid #f6938d;outline-offset:2px}
+
+/* Texte enrichi : paragraphes, titres et listes, conservés dans le HTML public. */
+:where([data-naom-rich]){display:block;margin-block:1em;min-width:0;overflow-wrap:break-word}
+[data-naom-rich] :is(p,div){max-width:none;line-height:inherit;font:inherit;color:inherit;text-transform:none;letter-spacing:normal;text-align:inherit}
+[data-naom-rich] p{margin-block:.75em .9em!important}
+[data-naom-rich] p:last-child{margin-bottom:0!important}
+[data-naom-rich] p+p{margin-top:.85em!important}
+[data-naom-rich] :is(h3,h4){font-family:Livvic,Arial,sans-serif;font-weight:650;letter-spacing:normal;text-transform:none;line-height:1.35;color:inherit;text-align:inherit;max-width:none;min-height:0;margin:1.15em 0 .45em!important}
+[data-naom-rich] h3{font-size:1.28em!important}
+[data-naom-rich] h4{font-size:1.1em!important}
+[data-naom-rich]>:is(h3,h4):first-child{margin-top:0!important}
+[data-naom-rich] :is(ul,ol){padding-inline-start:1.6em!important;margin:.7em 0 1em!important;display:block;text-align:start}
+[data-naom-rich] ul{list-style-type:disc!important}
+[data-naom-rich] ol{list-style-type:decimal!important}
+[data-naom-rich] li{display:list-item!important;list-style-type:inherit!important;font:inherit!important;line-height:inherit!important;margin:.3em 0!important;padding-inline-start:.12em}
+[data-naom-rich] li :is(ul,ol){margin:.3em 0 .4em!important}
+[data-naom-rich] li>p{margin:0!important}
+.naom-editor-bar button[data-act=title],.naom-editor-bar button[data-act=subtitle],.naom-editor-bar button[data-act=paragraph],.naom-editor-bar button[data-act=bullets],.naom-editor-bar button[data-act=numbered],.naom-editor-bar button[data-act=newpara]{background:#e8efdf;color:#315f58}
+
+/* Lot 7 : styles explicites, réversibles, conservés dans les exports. */
+.edit-normal-weight{font-weight:400!important}.edit-normal-font{font-family:Livvic,Arial,sans-serif!important}.edit-normal-color{color:var(--naom-editor-text, #414843)!important}
+.edit-clear,.edit-paragraph{font-family:Livvic,Arial,sans-serif!important;font-weight:400!important;font-style:normal!important;text-decoration:none!important;color:var(--naom-editor-text,#414843)!important;font-size:1rem!important;letter-spacing:normal!important;text-transform:none!important}
+.edit-title{font-family:Livvic,Arial,sans-serif!important;font-size:1.55rem!important;font-weight:650!important;line-height:1.35!important}.edit-subtitle{font-family:Livvic,Arial,sans-serif!important;font-size:1.25rem!important;font-weight:600!important;line-height:1.4!important}
+.edit-strong{font-weight:700!important}.edit-hand{font-family:Kalam,Livvic,sans-serif!important}.edit-rose{color:#b94f63!important}.edit-river{color:#467e76!important}
+body[data-theme=nocturne]{--naom-editor-text:#f4eee8}body[data-theme=nocturne] .edit-rose{color:#f6938d!important}body[data-theme=nocturne] .edit-river{color:#a7cfc2!important}
+.naom-editor-bar button[aria-pressed=true]{background:#f6c6bd;box-shadow:inset 0 0 0 2px #a76b3e}.naom-editor-active main{padding-bottom:18rem}
+
+/* Lot 7.1 — groupes d'outils distincts et styles explicites conservés hors édition. */
+.naom-editor-bar{display:block;padding:9px 14px;max-height:42vh;overscroll-behavior:contain}
+.editor-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:8px;flex-wrap:wrap}
+.naom-editor-bar .editor-heading [role=status]{flex:0 1 auto;font-size:12px;min-width:0}
+.editor-groups{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,245px),1fr));gap:8px;align-items:start}
+.editor-group{background:#fff6f0;color:#315f58;border-radius:8px;padding:8px 10px;min-width:0;align-self:stretch}
+.editor-group-title{display:block;font:700 12px Livvic,sans-serif;letter-spacing:.04em;margin-bottom:6px;color:#315f58}
+.editor-tools{display:flex;flex-wrap:wrap;gap:5px;align-items:center}
+.naom-editor-bar .editor-tools :is(button,label){padding:6px 8px;min-height:32px;background:#e5ebe3;border:1px solid #6a928a33;color:#315f58;box-shadow:none;font-size:12px;line-height:1.2}
+.naom-editor-bar .editor-group:nth-child(2) button{background:#f1e5db}
+.naom-editor-bar .editor-group:nth-child(4) button{background:#f4ded7}
+.naom-editor-bar .editor-group:nth-child(5) :is(button,label){background:#dce7dc}
+.naom-editor-bar .editor-tools button[aria-pressed=true]{background:#f6c6bd;box-shadow:inset 0 0 0 2px #a76b3e}
+.naom-editor-bar .editor-tools button:hover{filter:brightness(.96)}
+.naom-editor-active main{padding-bottom:42vh}
+/* Repeated class intentionally outranks older page-specific !important sizes. */
+main .edit-normal.edit-normal,main .edit-clear.edit-clear{font-family:Livvic,Arial,sans-serif!important;font-size:1.125rem!important;line-height:1.65!important;font-weight:400!important;font-style:normal!important;text-transform:none!important;letter-spacing:normal!important;color:var(--naom-editor-text,#414843)!important;text-decoration:none!important}
+main .edit-paragraph.edit-paragraph{font-family:Livvic,Arial,sans-serif!important;font-size:1.125rem!important;line-height:1.65!important;text-transform:none!important;letter-spacing:normal!important}
+main .edit-title.edit-title{font-size:1.55rem!important;line-height:1.35!important;font-weight:650!important}
+main .edit-subtitle.edit-subtitle{font-size:1.25rem!important;line-height:1.4!important;font-weight:600!important}
+main .edit-italic{font-style:italic!important}main .edit-normal-italic{font-style:normal!important}
+main .edit-brown{color:#92572f!important}body[data-theme=nocturne] main .edit-brown{color:#e6b38d!important}
+main .edit-indent-1{margin-inline-start:1.5em!important}main .edit-indent-2{margin-inline-start:3em!important}main .edit-indent-3{margin-inline-start:4.5em!important}
+main :is(h1,h2,h3,h4,p,div[data-naom-rich]):has(> span.edit-normal:only-child),main :is(h1,h2,h3,h4,p,div[data-naom-rich]):has(> span.edit-paragraph:only-child),main :is(h1,h2,h3,h4,p,div[data-naom-rich]):has(> span.edit-clear:only-child){font-size:1.125rem!important;line-height:1.65!important;min-height:0!important}
+@media(max-width:600px){.naom-editor-bar{max-height:44vh}.editor-groups{grid-template-columns:1fr}.naom-editor-active main{padding-bottom:44vh}}

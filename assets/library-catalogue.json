@@ -1,0 +1,273 @@
+{
+  "resources": [
+    {
+      "id": "choisir-de-vivre",
+      "title": "Choisir de vivre, un jour à la fois",
+      "kind": "Article",
+      "state": "À lire",
+      "access": "Gratuit",
+      "desc": "Pourquoi l’organisation devrait nous rendre du temps pour vivre.",
+      "themes": [
+        "Oppression organisationnelle",
+        "Liberté de choisir",
+        "Joie de vivre"
+      ],
+      "keywords": "charge mentale planner organisation",
+      "asset": "3e83f8a0bb471f39.png",
+      "url": "../carnets/choisir-de-vivre/index.html"
+    },
+    {
+      "id": "place-pour-moi",
+      "title": "Quelle place reste-t-il pour moi ?",
+      "kind": "Test",
+      "state": "À essayer en prévisualisation",
+      "access": "Gratuit",
+      "desc": "Quelques questions pour repérer ce que tu aimerais retrouver dans tes journées.",
+      "themes": [
+        "Connaissance de soi",
+        "Besoins personnels",
+        "Charge mentale",
+        "Passions et créativité",
+        "Énergie et repos"
+      ],
+      "keywords": "temps libre fatigue choix décider plaisir repos",
+      "asset": "ecb9eb402f46770b.png",
+      "url": "place-pour-moi/index.html"
+    },
+    {
+      "id": "retrouver-la-joie",
+      "title": "Choisir la vie",
+      "kind": "Parcours",
+      "state": "En préparation",
+      "access": "Premier parcours offert après le premier test · tarif habituel 15 € par foyer",
+      "desc": "Faire de la place à tes aspirations, une petite expérience à la fois.",
+      "themes": [
+        "Joie de vivre",
+        "Liberté de choisir",
+        "Passions et créativité",
+        "Oppression organisationnelle",
+        "Spontanéité"
+      ],
+      "keywords": "temps libre plaisir envie passion fatigue décisionnelle",
+      "asset": "79050895dd5061b3.png",
+      "url": "retrouver-la-joie/index.html"
+    },
+    {
+      "id": "mes-sources-de-joie",
+      "title": "Retrouver ce qui me donne de la joie",
+      "kind": "Protocole",
+      "state": "En préparation",
+      "access": "Prévu dans le parcours signature",
+      "desc": "Un accompagnement conversationnel pour explorer ce qui te fait vibrer.",
+      "themes": [
+        "Connaissance de soi",
+        "Joie de vivre",
+        "Besoins personnels",
+        "Passions et créativité"
+      ],
+      "keywords": "envies plaisir choix fatigue décisionnelle",
+      "asset": "9d4f95a9d5ad5baa.png",
+      "url": "mes-sources-de-joie/index.html"
+    },
+    {
+      "id": "quand-organiser-sa-vie-empeche-de-vivre",
+      "title": "Quand organiser sa vie empêche de la vivre",
+      "kind": "Article",
+      "state": "À lire",
+      "access": "Gratuit",
+      "desc": "Et si le problème n’était pas ton manque d’organisation, mais la place que l’organisation a prise dans ta vie ?",
+      "themes": [
+        "Oppression organisationnelle",
+        "Charge mentale",
+        "Liberté de choisir"
+      ],
+      "keywords": "Oppression organisationnelle Charge mentale Liberté de choisir Charge mentale",
+      "asset": "ecb9eb402f46770b.png",
+      "url": "../carnets/quand-organiser-sa-vie-empeche-de-vivre/index.html"
+    },
+    {
+      "id": "matins-avec-les-enfants",
+      "title": "Retrouver des matins plus paisibles avec les enfants",
+      "kind": "Article",
+      "state": "À lire",
+      "access": "Gratuit",
+      "desc": "Des préparatifs plus simples pour laisser davantage de place aux rires et à la complicité.",
+      "themes": [
+        "Parentalité",
+        "Vie familiale",
+        "Organisation domestique"
+      ],
+      "keywords": "Parentalité Vie familiale Organisation domestique Vie familiale",
+      "asset": "62d300ee2eb0b24e.png",
+      "url": "../carnets/matins-avec-les-enfants/index.html"
+    },
+    {
+      "id": "quand-le-repos-devient-une-tache",
+      "title": "Quand même le repos devient une tâche",
+      "kind": "Article",
+      "state": "À lire",
+      "access": "Gratuit",
+      "desc": "Retrouver le plaisir d’un temps libre sans devoir d’abord choisir le moment parfait.",
+      "themes": [
+        "Énergie et repos",
+        "Prise de décision",
+        "Passions et créativité"
+      ],
+      "keywords": "Énergie et repos Prise de décision Passions et créativité Énergie et repos",
+      "asset": "e68f4f06eaee19a1.png",
+      "url": "../carnets/quand-le-repos-devient-une-tache/index.html"
+    },
+    {
+      "id": "apprendre-aimer-langages-amour",
+      "title": "Apprendre à aimer : et si nous n’exprimions pas tous l’affection de la même façon ?",
+      "kind": "Article",
+      "state": "À lire",
+      "access": "Gratuit",
+      "desc": "Explorer les mots, les gestes et les attentions qui nous touchent, sans réduire l’amour à une étiquette.",
+      "themes": [
+        "Couple",
+        "Communication",
+        "Relations sociales"
+      ],
+      "keywords": "Couple Communication Relations sociales Relations",
+      "asset": "f08203686394a7dc.png",
+      "url": "../carnets/apprendre-aimer-langages-amour/index.html"
+    },
+    {
+      "id": "sautoriser-a-rever",
+      "title": "S’autoriser à rêver, avant de chercher comment tout organiser",
+      "kind": "Article",
+      "state": "À lire",
+      "access": "Gratuit",
+      "desc": "Préparer des vacances ou un projet en commençant par ce qui te donne envie, plutôt que par toutes les contraintes.",
+      "themes": [
+        "Projets et aspirations",
+        "Passions et créativité",
+        "Liberté de choisir"
+      ],
+      "keywords": "Projets et aspirations Passions et créativité Liberté de choisir Projets et passions",
+      "asset": "d7af187ffdc21d21.png",
+      "url": "../carnets/sautoriser-a-rever/index.html"
+    },
+    {
+      "id": "oser-sa-singularite",
+      "title": "Oser sa singularité sans passer sa vie à donner le change",
+      "kind": "Article",
+      "state": "À lire",
+      "access": "Gratuit",
+      "desc": "Reconnaître ses préférences, ses ressources et ses besoins pour faire des choix qui nous ressemblent.",
+      "themes": [
+        "Singularité",
+        "Connaissance de soi",
+        "Neuro-atypies"
+      ],
+      "keywords": "Singularité Connaissance de soi Neuro-atypies Singularité",
+      "asset": "5612a3adbd66a34d.png",
+      "url": "../carnets/oser-sa-singularite/index.html"
+    }
+  ],
+  "themes": {
+    "Mon fonctionnement": [
+      "Fonctions exécutives",
+      "Attention et concentration",
+      "Mémoire",
+      "Neuro-atypies",
+      "Prise de décision",
+      "Flexibilité cognitive"
+    ],
+    "Mon quotidien": [
+      "Charge mentale",
+      "Oppression organisationnelle",
+      "Organisation domestique",
+      "Repas",
+      "Gestion du temps",
+      "Vie professionnelle"
+    ],
+    "Mon équilibre intérieur": [
+      "Émotions",
+      "Connaissance de soi",
+      "Énergie et repos",
+      "Besoins personnels",
+      "Corps et sensations",
+      "Estime de soi"
+    ],
+    "Ma vie relationnelle": [
+      "Parentalité",
+      "Vie familiale",
+      "Couple",
+      "Amitiés",
+      "Communication",
+      "Relations sociales"
+    ],
+    "Mon épanouissement": [
+      "Joie de vivre",
+      "Passions et créativité",
+      "Spontanéité",
+      "Singularité",
+      "Projets et aspirations",
+      "Liberté de choisir"
+    ]
+  },
+  "programme": [
+    [
+      "Janvier",
+      "Choisir la vie",
+      "Retrouver de la place pour ce qui te donne de la joie."
+    ],
+    [
+      "Février",
+      "Apprendre à aimer",
+      "Explorer les langages de l’amour, ta manière de te sentir aimé et celle de l’autre, sans enfermer personne dans une catégorie."
+    ],
+    [
+      "Mars",
+      "Retrouver son élan",
+      "Explorer les petits pas qui facilitent le démarrage."
+    ],
+    [
+      "Avril",
+      "S’autoriser à rêver",
+      "Préparer les vacances, prendre du temps pour tes rêves et explorer les projets qui te font vibrer."
+    ],
+    [
+      "Mai",
+      "Une famille en harmonie",
+      "Cultiver la complicité et le partage."
+    ],
+    [
+      "Juin",
+      "Oser sa singularité",
+      "Accueillir ton fonctionnement, tes préférences et ta manière unique de vivre."
+    ],
+    [
+      "Juillet",
+      "Le goût de la spontanéité",
+      "Faire de la place aux envies imprévues."
+    ],
+    [
+      "Août",
+      "Habiter pleinement son corps",
+      "Être attentif à tes sensations et besoins."
+    ],
+    [
+      "Septembre",
+      "Une rentrée à mon rythme",
+      "Préparer les transitions sans multiplier les contraintes."
+    ],
+    [
+      "Octobre",
+      "Apprivoiser mon cerveau",
+      "Découvrir les fonctions exécutives."
+    ],
+    [
+      "Novembre",
+      "Cultiver mon énergie",
+      "Respecter tes ressources et tes temps de repos."
+    ],
+    [
+      "Décembre",
+      "Savourer l’essentiel",
+      "Retrouver ce qui donne du sens à tes journées."
+    ]
+  ]
+}
