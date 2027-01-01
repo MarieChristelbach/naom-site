@@ -100,9 +100,9 @@
   var prefB=mB?mB[1]:'';
   var st=document.createElement('style');
   st.textContent='#naom-bandeau{background:#EAF2E6;border-bottom:1px solid #CDE3CB;padding:12px 0;cursor:pointer;overflow:hidden;white-space:nowrap}'
-  +'#naom-bandeau .piste{display:inline-block;animation:naom-coule 60s linear infinite;will-change:transform}'
+  +'#naom-bandeau .piste{display:inline-block;animation:naom-coule 30s linear infinite;will-change:transform}'
   +'#naom-bandeau:hover .piste{animation-play-state:paused}'
-  +'@keyframes naom-coule{to{transform:translateX(-50%)}}'
+  +'@keyframes naom-coule{to{transform:translateX(-25%)}}'
   +'@media (prefers-reduced-motion:reduce){#naom-bandeau .piste{animation:none}}'
   +'#naom-bandeau img{height:30px;vertical-align:-8px;margin-right:8px;transition:transform .2s}'
   +'#naom-bandeau:hover img{transform:rotate(-6deg) scale(1.08)}'
@@ -120,7 +120,7 @@
   +'#naom-cadeau-carte .bouton{display:inline-block;text-decoration:none;padding:15px 38px;font-weight:700;background:#C24A72;color:#fff;border-radius:10px;box-shadow:0 1px 3px rgba(0,0,0,.12);font-size:17px}';
   var b=document.createElement('div');b.id='naom-bandeau';
   var msgB='<img alt="Cadeau NAOM" src="'+prefB+'assets/cadeau.png"/>Teste NAOM gratuitement : 10 \u00E9changes offerts \u00B7 quiz et parcours offerts \u00B7 sans achat \uD83C\uDF3F';
-  b.innerHTML='<b><span class="piste">'+msgB+'\u00A0\u00A0\u00B7\u00A0\u00A0'+msgB+'\u00A0\u00A0\u00B7\u00A0\u00A0</span></b>';
+  b.innerHTML='<b><span class="piste">'+(msgB+'\u00A0\u00A0\u00B7\u00A0\u00A0').repeat(4)+'</span></b>';
   main.insertBefore(b,main.firstChild);
   var f=document.createElement('div');f.id='naom-cadeau-fond';f.hidden=true;
   f.innerHTML='<div id="naom-cadeau-carte"><button class="offrir" aria-label="Fermer">\u2715</button><div class="scene"><img class="ferme" alt="Cadeau ferm\u00E9" src="'+prefB+'assets/cadeau.png"/><img class="ouvert" alt="Cadeau qui s\u2019ouvre" src="'+prefB+'assets/cadeau-ouvre.png"/><img class="loutre" alt="NAOM sort du cadeau !" src="'+prefB+'assets/cadeau-naom.png"/></div><p class="texte">Un cadeau pour toi \uD83E\uDDA6 : <b>10 \u00E9changes offerts</b> pour tester NAOM, ton quiz et un parcours offerts, sans rien acheter.</p><a class="bouton" href="https://naom.app/">J\u2019acc\u00E8de \u00E0 mon quiz maintenant</a></div>';
